@@ -3,6 +3,23 @@
   "latest": "0.39.7",
   "releases": [
     {
+      "version": "1.4.0",
+      "channel": "beta",
+      "date": "2026-11-27",
+      "ota": true,
+      "notes": "Beta. New in 1.4.0: Gauge Found - a new (or factory reset) gauge finds the gauges already in the car, switches its daisy chain on and offers Copy Settings or Copy & Update on the glass, so it needs no First Boot (Copy Settings needs the gauge copied on 1.4.0 or later; Copy & Update brings it up to date first). Also since 1.0.0: Scan My Car v2 and its DID library, touch panel tidy (Tap to Number, Sprite boot logo), per-page peak markers, Holley EFI, BMW 8HP gear and MaxxECU 8HP drive mode, Bluetooth tyre sensors and the car's own tyre module, and fixes from the Tiguan drives.",
+      "firmware": {
+        "path": "V1.4.0/firmware.bin",
+        "size": 3410688,
+        "sha256": "2b71d920cc988920364fdca78718b9c89a9a5dcbc7a29936af2a5ee95a6f2c57"
+      },
+      "filesystem": {
+        "path": "V1.4.0/littlefs.bin",
+        "size": 9764864,
+        "sha256": "45e8c20af34c83834b1ca00e7a669647edba0eb67d0dcf7f53e10c045d7d3197"
+      }
+    },
+    {
       "version": "1.0.0",
       "channel": "stable",
       "date": "2026-11-10",
