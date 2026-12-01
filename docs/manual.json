@@ -1,0 +1,54 @@
+{
+  "product": "can2gauge",
+  "subtitle": "Installation & Assembly Manual",
+  "firmware": "1.2.14",
+  "repo": "https://github.com/Forbes-Automotive/can2gauge",
+  "pdf_name": "can2gauge-Installation-Manual",
+  "cover_image": "images/unit-iso.png",
+  "vars": {
+    "repo_name": "Forbes-Automotive/can2gauge",
+    "repo_url": "https://github.com/Forbes-Automotive/can2gauge",
+    "fuse": "a 3 A fuse",
+    "power_feed": "The can2gauge is simplest on **ignition-switched 12 V** (live only with the ignition on). It can also run from a permanent feed: see [Power: switched or permanent](#power-switched-or-permanent).",
+    "disclaimer_extra": "**Readings and diagnostics.** The gauge reads, and in a few places requests, data on the car's diagnostic buses. IDs, scalings and protocols vary by vehicle, so check them against your own car before relying on any value, alert, trigger or output. Never run diagnostics, adaptations or fault-code clearing while driving. Forbes Automotive accepts no responsibility for incorrect readings or anything that follows from them.",
+    "open_source_note": "**Firmware.** The firmware is Forbes Automotive's. Don't load modified or third-party firmware onto the unit: if you do, you take responsibility for what it does."
+  },
+  "plugs": [
+    {
+      "id": "bus",
+      "type": "xh",
+      "pins": 4,
+      "title": "Bus plug, J_BUS1 / J_BUS2 (JST PA 4-pin)",
+      "subtitle": "Both plugs are the same, wired straight through. Wire colours are a suggestion.",
+      "labels": [
+        "+12 V",
+        "Ground",
+        "CAN-H",
+        "CAN-L"
+      ],
+      "colours": [
+        "red",
+        "black",
+        "orange",
+        "blue"
+      ]
+    },
+    {
+      "id": "out",
+      "type": "xh",
+      "pins": 3,
+      "title": "Output plug, J_OUT (JST PA 3-pin)",
+      "subtitle": "Every pin is optional. Wire colours are a suggestion.",
+      "labels": [
+        "Output",
+        "K-line",
+        "Dash lights"
+      ],
+      "colours": [
+        "green",
+        "purple",
+        "yellow"
+      ]
+    }
+  ]
+}
