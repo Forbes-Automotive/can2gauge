@@ -15,6 +15,8 @@ or 0-5 V sensors through an **adc2can**. With the **can2gauge Link** Android app
 > **Firmware 1.2.2** (1.0.0 was the first full release, board V3.4 "V1.0"). The source code will be published here.
 > Some paths still need their first test on a car: see [Still Being Tested](#still-being-tested).
 
+**Installation & Assembly Manual:** [read it on GitHub](docs/INSTALLATION.md) or [download the print-ready PDF](docs/can2gauge-Installation-Manual.pdf): plugs and pins, wiring, fitting and first setup, step by step.
+
 ## Contents
 
 1. [What You Need](#what-you-need)
