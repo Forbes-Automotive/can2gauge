@@ -17,4 +17,8 @@ data/
 dbc/
 tools/
 sim/
-docs/
+docs/*
+# ...except the installation manual (built by C:\.platformio\_Manuals\make_manual.py)
+!docs/INSTALLATION.md
+!docs/manual.json
+!docs/can2gauge-Installation-Manual.pdf
