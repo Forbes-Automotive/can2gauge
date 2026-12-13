@@ -1,12 +1,31 @@
 {
   "product": "can2gauge",
-  "latest": "0.39.7",
+  "latest": "1.7.0",
   "releases": [
+    {
+      "version": "1.7.0",
+      "channel": "stable",
+      "date": "2026-12-13",
+      "ota": true,
+      "minFrom": "0.39.8",
+      "notes": "Updates over the internet: the gauge fetches new firmware itself over Home WiFi or your phone's hotspot (menu > Update, or the OTA tab). Night dimming from the car's CAN (VW PQ / MQB / MLB). Glass I/O test and trigger cards, pages and menus follow your finger, Megasquirt and 11 wideband controllers, 9 more aftermarket ECUs. Install by USB from the updater page, or over WiFi from the OTA tab on 0.39.8 or later.",
+      "firmware": {
+        "path": "V1.7.0/firmware.bin",
+        "size": 3216544,
+        "sha256": "5f7a72e4b344a20e6ad81353c560964cfa912546c282eb4aac53a1ae8b0d279a"
+      },
+      "filesystem": {
+        "path": "V1.7.0/littlefs.bin",
+        "size": 9764864,
+        "sha256": "2a2c8619fbc51d60fc6b09130df212802e5d37280997d91bfeba5756b7673494"
+      }
+    },
     {
       "version": "1.4.0",
       "channel": "beta",
       "date": "2026-11-27",
-      "ota": true,
+      "ota": false,
+      "minFrom": "0.39.8",
       "notes": "Beta. New in 1.4.0: Gauge Found - a new (or factory reset) gauge finds the gauges already in the car, switches its daisy chain on and offers Copy Settings or Copy & Update on the glass, so it needs no First Boot (Copy Settings needs the gauge copied on 1.4.0 or later; Copy & Update brings it up to date first). Also since 1.0.0: Scan My Car v2 and its DID library, touch panel tidy (Tap to Number, Sprite boot logo), per-page peak markers, Holley EFI, BMW 8HP gear and MaxxECU 8HP drive mode, Bluetooth tyre sensors and the car's own tyre module, and fixes from the Tiguan drives.",
       "firmware": {
         "path": "V1.4.0/firmware.bin",
@@ -24,6 +43,7 @@
       "channel": "stable",
       "date": "2026-11-10",
       "ota": false,
+      "minFrom": "0.39.8",
       "notes": "Version 1.0.0, the first full release. Install by USB from the Forbes Automotive updater page: coming from 0.39.7 or older the flash layout changes, so this erases the gauge. Press Download Backup (Settings > Device) first, then Import Backup after. New since 0.45.1: gauge fonts (VDO, Smiths, Stack, Defi, Digital LCD and car-maker styles), pull-down quick actions (layout, peaks, sprite, units), Update Now on the glass for the daisy chain, faster shared settings across the chain, the screen's dashed lines fixed, VAG PQ intake temp and boost from Motor_3 / Motor_7, gear decoding checked for VAG PQ / MQB and the BMW 8HP, Scan My Car fills the gauges from a scan.",
       "firmware": {
         "path": "V1.0.0/firmware.bin",
@@ -41,6 +61,7 @@
       "channel": "beta",
       "date": "2026-11-06",
       "ota": false,
+      "minFrom": "0.39.8",
       "notes": "Beta. Install by USB from the Forbes Automotive updater page, not over WiFi: the flash layout changed in 0.39.8, so this erases the gauge. Press Download Backup (Settings > Device) first, then Import Backup after. New since 0.39.7: touch screen support, peak marker on every gauge, Metric (UK) units, simpler sprite reactions, WiFi sleep, Haldex quick settings, faster Scan My Car, many fixes.",
       "firmware": {
         "path": "V0.45.1/firmware.bin",
@@ -58,6 +79,7 @@
       "channel": "stable",
       "date": "2026-11-03",
       "ota": true,
+      "minFrom": "0.39.8",
       "notes": "This update resets every setting: press Download Backup (Settings > Device) first, then Import Backup after. New: First Boot and Scan My Car find every value the car has and suggest gauges and triggers, and can set the other gauges up the same; every Menu and Tabs item is on the screen's menu, with Navigation, usb2ip, Oil and Triggers screens; Update All Gauges from any gauge; Drag Timer; Simos 18; K-line OBD-II on any make; many fixes.",
       "firmware": {
         "path": "V0.39.7/firmware.bin",
@@ -75,6 +97,7 @@
       "channel": "stable",
       "date": "2026-10-31",
       "ota": true,
+      "minFrom": "0.39.8",
       "notes": "First public release: 8 gauge pages in 12 styles from CAN, K-line, OBD (wired or Bluetooth / WiFi dongle), adc2can, usb2ip ECUs and UDS / TP2.0 diagnostics with a DID library; daisy chain with gauge-to-gauge updates, triggers, data logger, fault codes and module scan.",
       "firmware": {
         "path": "V0.36.14/firmware.bin",
