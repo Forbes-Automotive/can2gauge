@@ -7,20 +7,26 @@ command per line and answers one line "@@C2G <code> <json>"; everything else on 
     GET <path>            -> the same JSON the web UI gets (status, settings, signals, ...)
     POST <path> <json>    -> settings and action posts
 
-The console starts only if a PC is on the USB port when the gauge boots, and it cannot serve routes that need query
-parameters (so not /api/log/data).
+Firmware 1.7.2 and later also answer GET /api/log and LOGDATA <from> <max> (the /api/log/data bytes, sent like FILEGET:
+"@@B64" lines and a CRC32), say "logdata":1 in PING, and start the console whether or not a PC was there at power-up.
+Older firmware starts the console only if a PC is on the USB port when the gauge boots, and has no way to copy the
+recording over USB (so the app logs live values there).
 """
 
 from __future__ import annotations
 
+import base64
+import binascii
 import json
 import threading
 import time
+import zlib
 from typing import Any
 
 import requests
 
 CONSOLE_MARK = "@@C2G "
+DATA_MARK = "@@B64 "
 CONSOLE_LINE_MAX = 1500  # the console takes lines up to 1600 characters
 
 
@@ -139,6 +145,7 @@ class SerialTransport(Transport):
             raise TransportError(f"can't open {port}: {error}") from error
         self.serial = port_obj
         self._pending = b""
+        self.has_log_data = False  # set by ping()
 
     def _read_line(self, deadline: float) -> str | None:
         while time.monotonic() < deadline:
@@ -155,43 +162,75 @@ class SerialTransport(Transport):
                 self._pending += chunk
         return None
 
-    def command(self, line: str, timeout: float | None = None) -> tuple[int, Any]:
-        """Sends one console line; returns (code, parsed JSON)."""
+    def _send(self, line: str) -> None:
         if len(line) > CONSOLE_LINE_MAX:
             raise TransportError("command too long for the USB console")
+        try:
+            self.serial.reset_input_buffer()  # a late answer to an earlier command mustn't be taken for this one
+        except Exception:
+            pass
+        self._pending = b""
+        try:
+            self.serial.write((line + "\n").encode("utf-8"))
+            self.serial.flush()
+        except Exception as error:
+            raise TransportError(f"{self.port_name}: write failed: {error}") from error
+
+    def _next_reply(self, deadline: float, data_lines: list[bytes] | None = None) -> tuple[int, Any]:
+        """The next "@@C2G <code> <json>" line. Debug lines are kept aside; "@@B64" lines go to data_lines if given."""
+        while True:
+            text = self._read_line(deadline)
+            if text is None:
+                raise TransportError(f"no answer on {self.port_name} (is the USB console running?)")
+            if data_lines is not None and text.startswith(DATA_MARK):
+                try:
+                    data_lines.append(base64.b64decode(text[len(DATA_MARK):].strip(), validate=True))
+                except (binascii.Error, ValueError) as error:
+                    raise TransportError(f"damaged data line on {self.port_name}") from error
+                continue
+            mark = text.find(CONSOLE_MARK)
+            if mark < 0:
+                if text.strip():
+                    self.debug_lines.append(text)
+                    del self.debug_lines[:-50]
+                continue
+            reply = text[mark + len(CONSOLE_MARK):]
+            code_text, _, json_text = reply.partition(" ")
+            try:
+                code = int(code_text)
+            except ValueError:
+                continue
+            try:
+                data = json.loads(json_text) if json_text.strip() else {}
+            except ValueError as error:
+                raise TransportError(f"unreadable answer on {self.port_name}") from error
+            return code, data
+
+    def command(self, line: str, timeout: float | None = None) -> tuple[int, Any]:
+        """Sends one console line; returns (code, parsed JSON)."""
         with self.lock:
-            try:
-                self.serial.reset_input_buffer()  # a late answer to an earlier command mustn't be taken for this one
-            except Exception:
-                pass
-            self._pending = b""
-            try:
-                self.serial.write((line + "\n").encode("utf-8"))
-                self.serial.flush()
-            except Exception as error:
-                raise TransportError(f"{self.port_name}: write failed: {error}") from error
+            self._send(line)
+            return self._next_reply(time.monotonic() + (timeout or self.timeout))
+
+    def get_bytes(self, line: str, timeout: float | None = None) -> bytes:
+        """A command answered the way FILEGET answers: @@C2G 200 {"size"}, "@@B64" lines, @@C2G 200 {"size","crc32"}.
+        The size and the CRC32 are checked."""
+        with self.lock:
+            self._send(line)
             deadline = time.monotonic() + (timeout or self.timeout)
-            while True:
-                text = self._read_line(deadline)
-                if text is None:
-                    raise TransportError(f"no answer on {self.port_name} (is the USB console running?)")
-                mark = text.find(CONSOLE_MARK)
-                if mark < 0:
-                    if text.strip():
-                        self.debug_lines.append(text)
-                        del self.debug_lines[:-50]
-                    continue
-                reply = text[mark + len(CONSOLE_MARK):]
-                code_text, _, json_text = reply.partition(" ")
-                try:
-                    code = int(code_text)
-                except ValueError:
-                    continue
-                try:
-                    data = json.loads(json_text) if json_text.strip() else {}
-                except ValueError as error:
-                    raise TransportError(f"unreadable answer on {self.port_name}") from error
-                return code, data
+            code, head = self._next_reply(deadline)
+            if code == 400 and isinstance(head, dict) and head.get("error") == "unknown command":
+                raise NotSupported(f"{line.split()[0]} isn't on this gauge's USB console (older firmware)")
+            if code != 200 or not isinstance(head, dict) or "size" not in head:
+                raise TransportError(f"{line.split()[0]}: {head.get('error') if isinstance(head, dict) else head}")
+            pieces: list[bytes] = []
+            code, tail = self._next_reply(deadline, pieces)
+        data = b"".join(pieces)
+        if code != 200 or not isinstance(tail, dict) or tail.get("size") != len(data) or len(data) != head["size"]:
+            raise TransportError(f"{line.split()[0]}: incomplete answer ({len(data)} of {head['size']} bytes)")
+        if "crc32" in tail and int(tail["crc32"]) != zlib.crc32(data):
+            raise TransportError(f"{line.split()[0]}: check value wrong - damaged on the way")
+        return data
 
     def _check(self, path: str, code: int, data: Any) -> Any:
         if code == 404:
@@ -202,7 +241,18 @@ class SerialTransport(Transport):
 
     def ping(self, timeout: float = 1.5) -> dict:
         code, data = self.command("PING", timeout)
-        return data if isinstance(data, dict) else {}
+        data = data if isinstance(data, dict) else {}
+        self.has_log_data = bool(data.get("logdata"))  # firmware 1.7.2+: GET /api/log and LOGDATA over USB
+        return data
+
+    @property
+    def supports_log_data(self) -> bool:
+        return self.has_log_data
+
+    def get_log_data(self, start: int, max_count: int) -> bytes:
+        if not self.has_log_data:
+            raise NotSupported("the recording can't be copied over this gauge's USB console (firmware before 1.7.2)")
+        return self.get_bytes(f"LOGDATA {int(start)} {int(max_count)}", timeout=max(self.timeout, 5.0))
 
     def get_json(self, path: str, timeout: float | None = None) -> Any:
         code, data = self.command("GET " + path, timeout)

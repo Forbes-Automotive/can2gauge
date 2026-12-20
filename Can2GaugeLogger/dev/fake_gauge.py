@@ -211,7 +211,8 @@ class FakeGauge:
         return server
 
     # ----- the USB console on a pty -----
-    def serve_console(self, debug_noise: bool = True) -> str:
+    def serve_console(self, debug_noise: bool = True, logdata: bool = False) -> str:
+        """logdata=True answers like firmware 1.7.2: PING says "logdata":1, GET /api/log and LOGDATA work."""
         import pty
         import tty
 
@@ -222,6 +223,15 @@ class FakeGauge:
 
         def reply(code: int, data) -> None:
             os.write(master, f"@@C2G {code} {json.dumps(data, separators=(',', ':'))}\n".encode())
+
+        def send_bytes(data: bytes) -> None:  # the way the firmware's consoleSendBytes / FILEGET send a block
+            import base64
+            import zlib
+
+            reply(200, {"size": len(data)})
+            for at in range(0, len(data), 576):
+                os.write(master, b"@@B64 " + base64.b64encode(data[at:at + 576]) + b"\n")
+            reply(200, {"size": len(data), "crc32": zlib.crc32(data)})
 
         def run():
             buffer = b""
@@ -239,7 +249,18 @@ class FakeGauge:
                     if debug_noise:
                         os.write(master, b"[  1234][I] LOGGER: tick\n")
                     if line == "PING":
-                        reply(200, {"version": gauge.version, "uptime": gauge.millis() // 1000})
+                        answer = {"version": gauge.version, "uptime": gauge.millis() // 1000}
+                        if logdata:
+                            answer["logdata"] = 1
+                        reply(200, answer)
+                    elif logdata and line == "GET /api/log":
+                        reply(200, gauge.log_status())
+                    elif logdata and (line == "LOGDATA" or line.startswith("LOGDATA ")):
+                        parts = (line.split() + ["0", "0"])[1:3]
+                        start, count = int(parts[0]), int(parts[1]) or 2000
+                        with gauge.lock:
+                            record = 4 + 4 * max(1, len(gauge.channels))
+                        send_bytes(gauge.log_data(start, min(count, 16384 // record)))
                     elif line == "GET /api/status":
                         reply(200, gauge.status())
                     elif line == "GET /api/settings":

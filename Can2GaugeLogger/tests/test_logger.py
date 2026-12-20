@@ -255,3 +255,41 @@ def test_searches_until_the_gauge_appears(tmp_path):
         fake.stop()
     finally:
         engine.shutdown()
+
+
+@pytest.mark.skipif(sys.platform == "win32", reason="needs a pty")
+def test_serial_with_firmware_1_7_2_copies_the_gauge_recorder(tmp_path):
+    fake = FakeGauge()
+    port = fake.serve_console(logdata=True)
+    try:
+        transport = SerialTransport(port)
+        assert transport.ping()["logdata"] == 1 and transport.supports_log_data
+        transport.close()
+        engine, rec = run_engine(EngineConfig(connection="serial", serial_port=port, channels=["rpm", "boost"],
+                                              rate_hz=50, output_dir=str(tmp_path)))
+        rec.wait_for(lambda: rec.rows() >= 100)
+        assert rec.of("session")[0]["mode"] == "gauge" and fake.running and fake.rate == 50
+        engine.stop_logging()
+        rec.wait_for(lambda: rec.of("ended"))
+        engine.shutdown()
+        log = read_csv(rec.of("ended")[-1]["path"])
+        assert len(log.times) == fake.total  # every sample the gauge took, over USB, none twice
+        assert all(0.0 <= b - a < 0.2 for a, b in zip(log.times, log.times[1:]))
+        assert not fake.running
+    finally:
+        fake.stop()
+
+
+@pytest.mark.skipif(sys.platform == "win32", reason="needs a pty")
+def test_older_console_says_logdata_is_not_there():
+    fake = FakeGauge()
+    port = fake.serve_console(logdata=False)
+    try:
+        transport = SerialTransport(port)
+        transport.ping()
+        assert not transport.supports_log_data
+        with pytest.raises(NotSupported):
+            transport.get_bytes("LOGDATA 0 10")  # the old console answers 400 unknown command
+        transport.close()
+    finally:
+        fake.stop()

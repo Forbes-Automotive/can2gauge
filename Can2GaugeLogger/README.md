@@ -24,15 +24,15 @@ or on the phone.
 
 ## Two Ways to Record
 
-| | Gauge recorder (WiFi) | Live values (WiFi or USB) |
+| | Gauge recorder (WiFi, or USB on firmware 1.7.2+) | Live values (WiFi or USB) |
 |---|---|---|
-| Who keeps time | The gauge (its own logger, `/api/log`) | The laptop asks for `/api/status` at the rate picked |
+| Who keeps time | The gauge (its own logger: `/api/log`, or `LOGDATA` over USB) | The laptop asks for `/api/status` at the rate picked |
 | Rate | 1, 2, 5, 10, 20 or 50 a second, exact | Up to what the link answers (USB: tens a second) |
 | Values | Up to 16 | Any number |
 | A dropout | Copied afterwards from the gauge's memory | A gap in the file |
 
-**Record with: Auto** uses the gauge recorder on WiFi and live values over USB. The USB console can't serve the
-recording itself (see *Firmware notes*).
+**Record with: Auto** uses the gauge recorder whenever the connection can copy it: always on WiFi, and over USB on
+firmware 1.7.2 or later. Older firmware over USB gets live values (the event log says which it found).
 
 ## Waking the Gauge
 
@@ -42,10 +42,13 @@ The app can't power a gauge up. What it can do:
   leaves. Once the app is connected the WiFi stays awake for as long as the app stays on it. If it has gone to sleep,
   open the menu on the gauge's screen (or switch the ignition off and on), and the app picks it up on its next search
   (every 2 seconds). To keep it from sleeping at all, set **Settings > WiFi > WiFi stays on: Always** in the web UI.
-- **USB.** The gauge starts its USB console **only if a PC is on the USB port when it powers up**. If the laptop was
-  plugged in later, press **Restart Gauge over USB Now**, or tick *Restart a gauge whose USB console is off*. Either one
-  restarts the ESP32-S3 through its USB reset line (the way esptool does, not into the bootloader), and it comes back
-  with the console on. The screen goes off for a few seconds.
+- **USB.** On firmware 1.7.2 and later the USB console is always on: plug the laptop in whenever you like. Older
+  firmware starts it **only if a PC is on the USB port when the gauge powers up**. If the laptop was plugged in later,
+  press **Restart Gauge over USB Now**, or tick *Restart a gauge whose USB console is off*. Either one restarts the
+  ESP32-S3 through its USB reset line (the way esptool does, not into the bootloader), and it comes back with the
+  console on. The screen goes off for a few seconds.
+- **Recording keeps the WiFi up.** On firmware 1.7.2 and later the WiFi doesn't sleep while the gauge's recorder is
+  running (ignition on), and a recording started from the screen or by *Auto Start* wakes it.
 
 ## Using It
 
@@ -105,13 +108,15 @@ actions, and the USB console with its debug lines in between and no `/api/log` r
 | `can2gauge_logger/csvlog.py` | The CSV writer and reader |
 | `can2gauge_logger/ui/` | The window, the graph, the channel picker |
 
-## Firmware Notes
+## Firmware 1.7.2
 
-Three small firmware changes would make the USB side as good as WiFi:
+The USB side needs three firmware changes, made in the firmware source as 1.7.2 (kept with the firmware, not in this
+repository):
 
-1. **Start the USB console whenever a PC appears**, not only when one is there at power-up. Then no restart is needed.
-2. **Serve the logger over the console**: `GET /api/log`, plus `/api/log/data` with `from` / `max` taken from the line
-   (e.g. `GET /api/log/data 1200 5000`, answered as one base64 line like FILEGET). The app would then use the gauge
-   recorder over USB too.
-3. **Keep the WiFi awake while the recorder runs**, so a laptop that drops off for a minute finds it again without
-   anyone touching the screen.
+1. **The USB console is always on**, not only when a PC was on the USB port at power-up.
+2. **The recorder over USB**: `GET /api/log`, and `LOGDATA <from> <max>`, which sends the same bytes as
+   `/api/log/data` the way FILEGET sends a file (`@@B64` lines, then the size and a CRC32), at most 16 KB a piece.
+   `PING` says `"logdata":1` on a gauge that has it.
+3. **Recording keeps the WiFi awake** (and wakes it), so a laptop that drops off finds the gauge again.
+
+The app works with older firmware too: over USB it logs live values there and offers the USB restart.

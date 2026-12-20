@@ -4,8 +4,9 @@ nothing about the window: it reports through a listener, listener(kind, payload)
 Two ways to log:
 
   gauge  The gauge's own data logger records (exact timing, 1-50 samples a second, up to 16 values) and the engine
-         copies the recording across as it grows (GET /api/log/data). The gauge keeps recording through a WiFi
-         dropout; on reconnect the engine copies what it missed, as far back as the gauge's memory holds. WiFi only.
+         copies the recording across as it grows (GET /api/log/data, or LOGDATA over USB on firmware 1.7.2+). The
+         gauge keeps recording through a dropout; on reconnect the engine copies what it missed, as far back as the
+         gauge's memory holds.
 
   live   The engine asks for the gauge's live values (GET /api/status) at the rate picked and stamps them with the PC's
          clock. Works over the USB console too. Timing is as good as the round trip (a few ms over USB).
@@ -268,8 +269,9 @@ class Engine:
         self.transport, self.gauge = found
         self._emit("gauge", version=self.gauge.version, uptime=self.gauge.uptime_s, via=self.gauge.via,
                    address=self.gauge.address)
-        self._say(f"Found can2gauge {self.gauge.version} on {self.gauge.address} "
-                  f"({'WiFi' if self.gauge.via == 'wifi' else 'USB'}), up {self.gauge.uptime_s} s")
+        how = "WiFi" if self.gauge.via == "wifi" else \
+            ("USB, recorder copy" if self.transport.supports_log_data else "USB, live values only")
+        self._say(f"Found can2gauge {self.gauge.version} on {self.gauge.address} ({how}), up {self.gauge.uptime_s} s")
         self._set_state("connected", f"Connected to {self.gauge.address}")
         if self.writer is not None or self.want_logging:
             self._begin_session()
@@ -355,7 +357,8 @@ class Engine:
         if mode == "auto":
             return "gauge" if self.transport.supports_log_data else "live"
         if mode == "gauge" and not self.transport.supports_log_data:
-            self._say("The gauge's recorder can't be copied over USB - logging live values instead", "warn")
+            self._say("This gauge's firmware can't copy its recording over USB (1.7.2 can) - logging live values instead",
+                      "warn")
             return "live"
         return mode
 
