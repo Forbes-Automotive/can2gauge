@@ -1,0 +1,42 @@
+# Can2GaugeLogger: runs the tests, then builds the Windows app and keeps it as a download on the run's page
+# (Actions > the run > Artifacts > Can2GaugeLogger-windows).
+name: Can2GaugeLogger
+
+on:
+  push:
+    paths:
+      - "Can2GaugeLogger/**"
+      - ".github/workflows/can2gauge-logger.yml"
+  pull_request:
+    paths:
+      - "Can2GaugeLogger/**"
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: Can2GaugeLogger
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: python -m pip install -r requirements-dev.txt
+      - name: Test
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: python -m pytest -q tests
+      - name: Build
+        run: pyinstaller --noconfirm --clean packaging/Can2GaugeLogger.spec
+      - name: Smoke test the build
+        shell: pwsh
+        run: |
+          $p = Start-Process dist/Can2GaugeLogger/Can2GaugeLogger.exe -ArgumentList "--headless","--host","127.0.0.1:9","--duration","3" -PassThru -Wait
+          if ($p.ExitCode -ne 0) { throw "the built app exited with $($p.ExitCode)" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Can2GaugeLogger-windows
+          path: Can2GaugeLogger/dist/Can2GaugeLogger

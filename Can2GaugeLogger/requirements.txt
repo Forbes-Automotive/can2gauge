@@ -1,0 +1,5 @@
+PySide6-Essentials>=6.6
+pyqtgraph>=0.13.3
+numpy>=1.26
+pyserial>=3.5
+requests>=2.31
