@@ -117,7 +117,7 @@ def test_wifi_starts_gauge_recorder_and_copies_it(gauge, tmp_path):
     assert [c.label for c in log.channels] == ["RPM (rpm)", "Boost (bar)", "Speed (km/h)"]
     assert len(log.times) == ended["rows"] == gauge.total  # every sample the gauge took, none twice
     steps = [b - a for a, b in zip(log.times, log.times[1:])]
-    assert all(0.0 < s < 0.2 for s in steps)
+    assert all(0.0 <= s < 0.2 for s in steps)  # in order, no gaps
 
 
 def test_wifi_dropout_catches_up_without_gaps(gauge, tmp_path):

@@ -35,7 +35,7 @@ SIGNALS = [
 class FakeGauge:
     def __init__(self, version: str = "1.7.0", capacity: int = 100000):
         self.version = version
-        self.boot = time.monotonic()
+        self.boot = time.perf_counter()  # high resolution on Windows too (monotonic ticks every ~16 ms there)
         self.capacity = capacity
         self.lock = threading.Lock()
         self.settings = {"log": {"signals": ["rpm", "boost", "coolant"] + ["none"] * 13, "rateHz": 10,
@@ -55,7 +55,7 @@ class FakeGauge:
         threading.Thread(target=self._logger_task, daemon=True).start()
 
     def millis(self) -> int:
-        return int((time.monotonic() - self.boot) * 1000)
+        return int((time.perf_counter() - self.boot) * 1000)
 
     def value(self, key: str, t: float) -> float:
         if key in self.stale:
