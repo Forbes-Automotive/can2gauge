@@ -1,6 +1,10 @@
 # can2gauge mounts V1.1 (27 Dec 2026)
 
-**[Download everything as one zip](https://github.com/Forbes-Automotive/can2gauge/releases/download/mounts/can2gauge_mounts.zip)**, or pick what you need from the [Mounts page](https://can2gauge.com/mounts/).
+Download a set, or pick single files from the [Mounts page](https://can2gauge.com/mounts/):
+
+- [Made for one car](zips/can2gauge_mounts_cars.zip): the vent pods and the Mk4 ashtray
+- [Universal](zips/can2gauge_mounts_universal.zip): radio slots, column, dash, panels, round vents, curve cards and shared parts
+- [Pillar pods](zips/can2gauge_mounts_pillar.zip): 1, 2 and 3 gauges. Get the universal set too, it has the clamp bar, caps and curve cards
 
 Holders for the can2gauge: radio slots, panels, pillars, steering column, dash top and round vents. Laid out like the SpeedPulser speedo housings, one folder per type.
 
