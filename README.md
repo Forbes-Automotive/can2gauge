@@ -34,7 +34,7 @@ or 0-5 V sensors through an **adc2can**. With the **can2gauge Link** Android app
 ## What You Need
 
 - **The gauge** with its U-bracket.
-- **A 52 mm hole or pod** (A-pillar, vent or DIN pods made for 52 mm gauges).
+- **A 52 mm hole or pod** (A-pillar, vent or DIN pods made for 52 mm gauges), or print one from [Enclosures/Mounts](Enclosures/Mounts/README.md).
 - **12 V and ground**: a switched (ignition) feed is simplest.
 - **One way to read the car**:
 
