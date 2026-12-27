@@ -1,4 +1,6 @@
-# can2gauge mounts V1.0 (27 Dec 2026)
+# can2gauge mounts V1.1 (27 Dec 2026)
+
+**[Download everything as one zip](https://github.com/Forbes-Automotive/can2gauge/releases/download/mounts/can2gauge_mounts.zip)**, or pick what you need from the [Mounts page](https://can2gauge.com/mounts/).
 
 Holders for the can2gauge: radio slots, panels, pillars, steering column, dash top and round vents. Laid out like the SpeedPulser speedo housings, one folder per type.
 
