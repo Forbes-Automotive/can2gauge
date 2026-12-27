@@ -47,6 +47,114 @@
      "Socket clamp"
     ]
    ]
+  },
+  {
+   "group": "Made for one car",
+   "id": "c3",
+   "name": "Golf Mk3 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "Replaces the insert in the centre vent, with air slots next to the gauge.",
+   "fixings": "2 × M3 × 8 from behind into the gauge. No clamp bar needed",
+   "check": "Measure your vent first. This one is drawn for 114.5 × 64.4 × 28 mm. The body is 114.1 × about 64 mm at its widest. It swings in the way the original insert does. The gauge head hangs over one end by about 10 mm.",
+   "parts": [
+    [
+     "vw/golf-mk3-vent/c2g_golf-mk3-vent_gauge-right.stl",
+     "Gauge on the right"
+    ],
+    [
+     "vw/golf-mk3-vent/c2g_golf-mk3-vent_gauge-left.stl",
+     "Gauge on the left"
+    ]
+   ]
+  },
+  {
+   "group": "Made for one car",
+   "id": "c4",
+   "name": "Golf Mk4 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "Replaces the vent box, with air slots next to the gauge.",
+   "fixings": "2 × M3 × 8 from behind into the gauge. No clamp bar needed",
+   "check": "Measure your vent first. This one is drawn for 90.75 × 56 × 25 mm, pivots 7.6 and 5.9 mm, 10 mm back from the face. Tip the big pivot in first, then press the other side. That wall is a thin strip that springs in about 3 mm.",
+   "parts": [
+    [
+     "vw/golf-mk4-vent/c2g_golf-mk4-vent_gauge-right.stl",
+     "Gauge on the right"
+    ],
+    [
+     "vw/golf-mk4-vent/c2g_golf-mk4-vent_gauge-left.stl",
+     "Gauge on the left"
+    ]
+   ]
+  },
+  {
+   "group": "Made for one car",
+   "id": "c5",
+   "name": "Golf Mk5 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "Goes in place of the vent fins and sits in the curved rails at each side.",
+   "fixings": "2 × M3 × 8 from behind into the gauge. No clamp bar needed",
+   "check": "Measure your vent first. This one is drawn for 100 mm across the rails, 55.5 mm tube. It is a push fit and nothing clicks. A strip of foam tape on each rail takes up any slack. Print it with supports.",
+   "parts": [
+    [
+     "vw/golf-mk5-vent/c2g_golf-mk5-vent.stl",
+     "Golf Mk5 vent"
+    ]
+   ]
+  },
+  {
+   "group": "Made for one car",
+   "id": "ca3",
+   "name": "Audi A3 8L vent",
+   "up": "front",
+   "label": "Version",
+   "text": "Replaces the fins. It clips into the original fin pivot holes.",
+   "fixings": "2 × M3 × 8 from behind into the gauge. No clamp bar needed",
+   "check": "Measure your vent first. This one is drawn for 80.9 mm across the pins, 8.3 mm between fins. The vent is slightly narrower at the top and bottom of one side, so pick the file to match. The 14 pivot pins are only 1.2 mm across, so go gently. Print it with supports.",
+   "parts": [
+    [
+     "audi/a3-8l-vent/c2g_a3-8l-vent_narrow-left.stl",
+     "Narrow end left"
+    ],
+    [
+     "audi/a3-8l-vent/c2g_a3-8l-vent_narrow-right.stl",
+     "Narrow end right"
+    ]
+   ]
+  },
+  {
+   "group": "Made for one car",
+   "id": "ce46",
+   "name": "BMW E46 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "Fills the vent face, with fins either side of the gauge.",
+   "fixings": "2 × M3 × 8 from behind into the gauge. No clamp bar needed",
+   "check": "Measure your vent first. This one is drawn for 102.1 × 69.9 mm, face curved 12.5 mm. It is a push fit and nothing clicks. A strip of foam tape round the edge takes up any slack. Print it with supports.",
+   "parts": [
+    [
+     "bmw/e46-vent/c2g_e46-vent.stl",
+     "BMW E46 vent"
+    ]
+   ]
+  },
+  {
+   "group": "Made for one car",
+   "id": "cf7",
+   "name": "Fiesta Mk7 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "Plugs into the round vent once the ball is out.",
+   "fixings": "2 × M3 × 8 from behind into the gauge. No clamp bar needed, 2 loops of 3 mm O-ring cord",
+   "check": "Measure your vent first. This one is drawn for 66 mm spigot. Grips on two loops of 3 mm O-ring cord, so it does not need tape. That vent will not blow as well.",
+   "parts": [
+    [
+     "ford/fiesta-mk7-vent/c2g_fiesta-mk7-vent.stl",
+     "Fiesta Mk7 vent"
+    ]
+   ]
   }
  ],
  "cars": [
@@ -54,6 +162,54 @@
    "VW Golf Mk4 ashtray",
    [
     "mk4ash"
+   ],
+   "",
+   true
+  ],
+  [
+   "VW Golf Mk3 centre vent",
+   [
+    "c3"
+   ],
+   "",
+   true
+  ],
+  [
+   "VW Golf Mk4 vent",
+   [
+    "c4"
+   ],
+   "",
+   true
+  ],
+  [
+   "VW Golf Mk5 vent",
+   [
+    "c5"
+   ],
+   "",
+   true
+  ],
+  [
+   "Audi A3 8L vent",
+   [
+    "ca3"
+   ],
+   "",
+   true
+  ],
+  [
+   "BMW E46 vent",
+   [
+    "ce46"
+   ],
+   "",
+   true
+  ],
+  [
+   "Ford Fiesta Mk7 round vent",
+   [
+    "cf7"
    ],
    "",
    true

@@ -76,6 +76,12 @@ The three gauge pod is in `pillar/3-gauge-heavy/`. It has two screws at each end
 | `panel/c2g_panel_underdash` | Hangs under the dash, face tilted up 12 degrees | 2 x M5 or No. 10 x 20 countersunk, 2 flat caps |
 | `vent-round/` | Plugs into a round vent, 60 to 90 mm in 5 mm steps | short cup, M3 x 4 insert in the bar, M3 x 10, 3 mm O-ring cord |
 | `vw/golf-mk4-ashtray/` | Mk4 Golf ashtray with a fold-flat gauge. Has its own [README](vw/golf-mk4-ashtray/README.md) | in its README |
+| `vw/golf-mk3-vent/` | VW Golf Mk3 centre vent. Has its own [README](vw/golf-mk3-vent/README.md) | 2 x M3 x 8, no clamp bar |
+| `vw/golf-mk4-vent/` | VW Golf Mk4 vent. Has its own [README](vw/golf-mk4-vent/README.md) | 2 x M3 x 8, no clamp bar |
+| `vw/golf-mk5-vent/` | VW Golf Mk5 vent. Has its own [README](vw/golf-mk5-vent/README.md) | 2 x M3 x 8, no clamp bar |
+| `audi/a3-8l-vent/` | Audi A3 8L vent. Has its own [README](audi/a3-8l-vent/README.md) | 2 x M3 x 8, no clamp bar |
+| `bmw/e46-vent/` | BMW E46 vent. Has its own [README](bmw/e46-vent/README.md) | 2 x M3 x 8, no clamp bar |
+| `ford/fiesta-mk7-vent/` | Ford Fiesta Mk7 round vent. Has its own [README](ford/fiesta-mk7-vent/README.md) | 2 x M3 x 8, no clamp bar |
 | `curve-gauges/` | Cards and strips for picking a curve. PLA is fine | none |
 
 STEP files are in `step/` for everything but the triple. The pods are there in one curve each, because the rest are the same model with a different radius.
