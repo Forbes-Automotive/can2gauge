@@ -2,9 +2,9 @@
 
 Holders for the can2gauge: radio slots, panels, pillars, steering column, dash top and round vents. Laid out like the SpeedPulser speedo housings, one folder per type.
 
-If you fit one, let me know what car it went in, which file you used and how it fitted, good or bad.
-
 Print `common/c2g_seat-test-ring.stl`, a clamp bar and one screw cap first. If the gauge drops in, clamps up and the cap pushes in, everything else uses the same sizes.
+
+If you fit one, let me know how it went: the car, the file you used, and whether it needed anything changing. That's how the library gets better.
 
 ![overview](can2gauge_mounts_overview.png)
 
@@ -32,7 +32,12 @@ Print the cards in `curve-gauges/` and hold each edge on the trim. The one with 
 | Column, 1/2 gauges | same as the pillar | - |
 | Dash top, 1/2/3 gauges and the swivel base | flat, R2000, 1000, 650, 500, 400, 330, and hollow 2000, 1000, 650, 500, 400 | - |
 
+
 Between two sizes, the worst gap works out at about 0.3 mm across a pillar foot and 0.7 mm under a column or dash pod. It's 1.2 mm on column curves tighter than R75, and up to 1.4 mm along a three-gauge pillar pod. Fill what's left with foam-backed tape.
+
+## Three gauges on a pillar
+
+The three gauge pod is in `pillar/3-gauge-heavy/`. It has two screws at each end instead of one, and needs 6 walls and 100 % infill. There was a slimmer one, but it came out too weak on the computer so I've left it out.
 
 ## Fitting a pod
 
@@ -60,7 +65,8 @@ Between two sizes, the worst gap works out at about 0.3 mm across a pillar foot 
 | `common/c2g_screw-cap_flat` | Hides the screws on everything but the pillar pods | push fit |
 | `common/c2g_screw-cap_pillar` | Same for the pillar pods. Its top is sloped to match the foot | push fit |
 | `common/c2g_trim-collar`, `short-cup`, `rear-cover` | Collar is optional, short cup is for round vents, rear cover closes the back of either cup | cover: M3 x 4 insert in the bar, M3 x 25 |
-| `pillar/` | 180 pods, 12 degree lean | 2 x No. 8 or M4 x 25 countersunk, 2 pillar caps |
+| `pillar/1-gauge`, `2-gauge` | 116 pods, 12 degree lean | 2 x No. 8 or M4 x 25 countersunk, 2 pillar caps |
+| `pillar/3-gauge-heavy` | 64 heavy triple pods, same lean | 4 x No. 8 or M4 pan head (not countersunk) + 9 mm washers, 4 pillar caps. The plastic under the washer is 21 to 42 mm thick depending on the curve, so poke something down the hole, measure it and add 12 mm |
 | `column/` | 32 pods, face tilted up 10 degrees. The screws are on a tail behind the pod, out of sight | 2 x No. 8 or M4 x 30 countersunk, 2 flat caps |
 | `dash/1-gauge`, `2-gauge`, `3-gauge` | 36 fixed dash-top pods, same idea as the column pods | as column |
 | `dash/swivel` | Base (12 curves), stalk and cup. Turns and tips | 3 x No. 8 or M4 x 20 countersunk, 3 flat caps, M5 x 16 cap head + washer, M5 x 30, 2 x M5 nyloc |
@@ -96,7 +102,7 @@ STEP files are in `step/` for everything but the triple. The pods are there in o
 
 **Before you finish:** gauges stick out about 31 mm on a single DIN and 20 mm on a double. Go through every gear, and check you can still reach the hazard switch and heater controls. The single DIN faces overlap the trim by about 16 mm above and below the slot.
 
-**Three gauges in a single DIN** takes three bare CT2 panels and PCBs, 9 x M2 x 3 inserts, 9 x M2 x 14 and 3 of the V4.16 caps. No clamp bars. It doesn't suit the large-lens CT panel. The holder has its supports built in, so print it with slicer supports **off**.  For three gauges in a double DIN hole, put it in the double to single frame.
+**Three gauges in a single DIN** takes three bare CT2 panels and PCBs, 9 x M2 x 3 inserts, 9 x M2 x 14 and 3 of the V4.16 caps. No clamp bars. It doesn't suit the large-lens CT panel. The holder has its supports built in, so print it with slicer supports **off**. For three gauges in a double DIN hole, put it in the double to single frame.
 
 ## Dash swivel
 
@@ -119,18 +125,27 @@ A gauge draws 3 A at most, and that includes its switched output.
 
 - ASA, 0.2 mm layers, 4 walls, 25 % infill unless it says otherwise.
 - **Pillar, column and dash pods: 5 walls, 50 % infill.** They need it, see below.
+- **Heavy triple pillar pod: 6 walls, 100 % infill.**
 - Clamp bar and stalk 60 %. Screw caps 100 %.
 - Everything is already the right way up and needs no supports.
 
 ## What's been checked
 
-- **On the computer only:** I loaded the triple pillar pod and the single column pod with 20 times their own weight, at 60 C. The pillar pod came out at 2.0 times the load and the column pod at 4.3. My target was 2.
-- **A bad print is a different story.** With poor layer bonding, the pillar pod could break below that load. Dry the filament, keep the chamber warm, and scrap anything with visible layer splits.
+- **On the computer only:** I loaded the pods with 20 times their own weight, at 60 C, and aimed for them to take twice that.
+
+| Pod | Times the load it should take |
+|---|---|
+| Column, 1 gauge | 4.3 |
+| Pillar, 1 gauge | 5.7 |
+| Pillar, 2 gauges | 2.1 |
+| Pillar, 3 gauges, heavy | 2.5 to 3.2 across the curves I tried, with the plastic at only 30 % of its normal strength |
+
+- The column figure treats the screws as completely rigid, so it's on the hopeful side. The pillar ones only let the screw heads push.
+- **A bad print is a different story.** With poor layer bonding, the two gauge pillar pod could break below that load. Dry the filament, keep the chamber warm, and scrap anything with visible layer splits.
 - That doesn't cover the screws pulling out of the trim, or the trim itself.
 - Edges you could hit are rounded to 3 mm. The mouth of the cubby is only 1 mm, because the wall is 2.4 mm thick.
 
-
-The `viewer/` file is a light copy of the three-gauge holder for the website's 3D view. Print the one in `din/`.
+None of this is crash testing. If you're not sure about a position, ask someone who knows vehicle interiors.
 
 ## Brands and holders I looked at
 
@@ -144,3 +159,5 @@ Only the type of mount was taken from these, no shapes were copied or measured.
 - [CravenSpeed FlexPod](https://www.cravenspeed.com/the-flexpod-gauge-mount-for-mazda-mx-5-miata-4th-gen-nd-52mm/), [Rexpeed dash pod](https://www.ftspeed.com/products/fr34-rexpeed-triple-dash-gauge-pod), [VUDU vent pod](https://vuduperformance.com/products/ford-fiesta-mk7-vent-pod)
 
 DIN sizes: [ISO 7736](https://en.wikipedia.org/wiki/ISO_7736), and [182 x 53 mm slot](https://www.paruzzi.com/en/radio-mounting-console/543-101). Radio width and M5 x 8 bracket screws: [Kenwood install guide](https://manuals.jvckenwood.com/download/files/B5K-1159_ref_K_En_20b.pdf). Why the bracket holes vary: [Installdr](https://www.installdr.com/TechDocs/999015.pdf).
+
+`viewer/` is a light copy of the three gauge DIN holder for the website's 3D view, print the one in `din/`. `extra.json` is the website's list of new mounts.

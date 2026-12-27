@@ -34,3 +34,5 @@ No SRS mark on the trim isn't proof there's no airbag. If you're not sure, use a
 - **Round vent:** calliper across the bare opening, and the depth before it narrows. Pick the nearest file, or set `vent_d`.
 - **Column, pillar or dash top:** use the cards and strips in `curve-gauges/`. Note the closest curve for each car and it can go in this table.
 - **Slat vent:** opening width and height, depth, and where the clips or pivots sit. Three photos beside a ruler help.
+
+If you fit one, tell me the car and the file you used, and whether it needed changing. I'll add it to the table.
