@@ -6,6 +6,7 @@ I couldn't find published sizes for the trim these pods fit, so no new car-speci
 
 | Make / car | What's sold | Use now | Measure for a proper one |
 |---|---|---|---|
+| VW Golf 4 | - | [fold-flat ashtray](vw/golf-mk4-ashtray/README.md), made for it | - |
 | VW Golf 4/5/6/7 | vent, column | `column`, `dash` (check for a knee airbag) | column cowl curve and width |
 | VW Golf 3 | [column](https://www.awesomegti.com/shop-by-brand/newsouth-performance/newsouth-mk3-golf-column-pod) | `column` (check for a knee airbag) | column cowl curve and width |
 | VW Polo 6R | [centre vent](https://www.ebay.com/str/3rdesign) | `dash` | vent opening, depth, clip points |

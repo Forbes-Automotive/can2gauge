@@ -1,1 +1,62 @@
-{"types":[],"cars":[]}
+{
+ "types": [
+  {
+   "group": "Made for one car",
+   "id": "mk4ash",
+   "name": "Golf Mk4 ashtray",
+   "up": "front",
+   "label": "Part",
+   "text": "Replaces the Mk4 ashtray. The gauge folds flat so the lid still shuts, and lifts to 25° or 40°. There's a holder for a 12V outlet too. You need all the parts, and two of the hold-down marked × 2.",
+   "fixings": "M3 button head screws and the original floor screw. The full list and fitting steps are in the vw folder on GitHub",
+   "check": "Print the tray first and try it with the lid. The pod and carrier need slicer supports, unlike the other mounts. Never fit the cigarette lighter element, it's a 12V outlet only. Leave the USB-C slots empty.",
+   "parts": [
+    [
+     "vw/golf-mk4-ashtray/c2g_golf-mk4-ashtray_pod.stl",
+     "Pod"
+    ],
+    [
+     "vw/golf-mk4-ashtray/c2g_golf-mk4-ashtray_tray.stl",
+     "Tray"
+    ],
+    [
+     "vw/golf-mk4-ashtray/c2g_golf-mk4-ashtray_carrier.stl",
+     "Gauge carrier"
+    ],
+    [
+     "vw/golf-mk4-ashtray/c2g_golf-mk4-ashtray_catch.stl",
+     "Catch"
+    ],
+    [
+     "vw/golf-mk4-ashtray/c2g_golf-mk4-ashtray_hinge-cap_left.stl",
+     "Hinge cap, left"
+    ],
+    [
+     "vw/golf-mk4-ashtray/c2g_golf-mk4-ashtray_hinge-cap_right.stl",
+     "Hinge cap, right"
+    ],
+    [
+     "vw/golf-mk4-ashtray/c2g_golf-mk4-ashtray_hold-down_print-2.stl",
+     "Hold-down × 2"
+    ],
+    [
+     "vw/golf-mk4-ashtray/c2g_golf-mk4-ashtray_hold-down_side.stl",
+     "Hold-down, side"
+    ],
+    [
+     "vw/golf-mk4-ashtray/c2g_golf-mk4-ashtray_socket-clamp.stl",
+     "Socket clamp"
+    ]
+   ]
+  }
+ ],
+ "cars": [
+  [
+   "VW Golf Mk4 ashtray",
+   [
+    "mk4ash"
+   ],
+   "",
+   true
+  ]
+ ]
+}

@@ -75,6 +75,7 @@ The three gauge pod is in `pillar/3-gauge-heavy/`. It has two screws at each end
 | `panel/c2g_panel_flush` | Flat plate over your own cut-out. Cut 68 mm holes at 84 mm centres | 4 x M4 x 16 countersunk, 4 flat caps |
 | `panel/c2g_panel_underdash` | Hangs under the dash, face tilted up 12 degrees | 2 x M5 or No. 10 x 20 countersunk, 2 flat caps |
 | `vent-round/` | Plugs into a round vent, 60 to 90 mm in 5 mm steps | short cup, M3 x 4 insert in the bar, M3 x 10, 3 mm O-ring cord |
+| `vw/golf-mk4-ashtray/` | Mk4 Golf ashtray with a fold-flat gauge. Has its own [README](vw/golf-mk4-ashtray/README.md) | in its README |
 | `curve-gauges/` | Cards and strips for picking a curve. PLA is fine | none |
 
 STEP files are in `step/` for everything but the triple. The pods are there in one curve each, because the rest are the same model with a different radius.
