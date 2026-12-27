@@ -87,6 +87,8 @@ The three gauge pod is in `pillar/3-gauge-heavy/`. It has two screws at each end
 | `mazda/mx5-na-nb-vent/` | Mazda MX-5 NA / NB round vent. Has its own [README](mazda/mx5-na-nb-vent/README.md) | 2 x M3 x 8, no clamp bar |
 | `mini/r53-vent/` | MINI R50 / R52 / R53 round vent. Has its own [README](mini/r53-vent/README.md) | 2 x M3 x 8, no clamp bar |
 | `honda/civic-ep3-vent/` | Honda Civic EP3 vent. Has its own [README](honda/civic-ep3-vent/README.md) | 2 x M3 x 8, no clamp bar |
+| `bmw/f-series-vent/` | BMW 1 / 2 / 3 / 4 Series F-chassis centre vent. Has its own [README](bmw/f-series-vent/README.md) | 2 x M3 x 8, no clamp bar |
+| `vw/golf-mk6-vent/` | VW Golf Mk6 side vent. Has its own [README](vw/golf-mk6-vent/README.md) | 2 x M3 x 8, no clamp bar |
 | `curve-gauges/` | Cards and strips for picking a curve. PLA is fine | none |
 
 STEP files are in `step/` for everything but the triple. The pods are there in one curve each, because the rest are the same model with a different radius.

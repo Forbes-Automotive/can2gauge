@@ -235,6 +235,42 @@
      "Civic EP3 vent"
     ]
    ]
+  },
+  {
+   "group": "Made for one car",
+   "id": "cfs",
+   "name": "BMW F-series vent",
+   "up": "front",
+   "label": "Version",
+   "text": "Replaces the fins in the centre vent and clips into their pivot holes.",
+   "fixings": "2 × M3 × 8 from behind into the gauge. No clamp bar needed",
+   "check": "Measure your vent first. This one is drawn for 113 mm across the pins, 12 to 12.5 mm between fins. The pins are only 2 mm across, so go gently. The row of pins at one edge sits 3 mm deeper than at the other, so turn the pod to match your vent. The gauge screws work either way round. Print it with supports.",
+   "parts": [
+    [
+     "bmw/f-series-vent/c2g_f-series-vent.stl",
+     "BMW F-series vent"
+    ]
+   ]
+  },
+  {
+   "group": "Made for one car",
+   "id": "c6",
+   "name": "Golf Mk6 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "Replaces the fins in the side vent.",
+   "fixings": "2 × M3 × 8 from behind into the gauge. No clamp bar needed",
+   "check": "Measure your vent first. This one is drawn for 128 mm across the tabs, 124 × 50 mm frame. The vent has one top corner cut away, so pick the file to match yours, looking at the dash. Print it with supports.",
+   "parts": [
+    [
+     "vw/golf-mk6-vent/c2g_golf-mk6-vent_cut-corner-left.stl",
+     "Cut corner on the left"
+    ],
+    [
+     "vw/golf-mk6-vent/c2g_golf-mk6-vent_cut-corner-right.stl",
+     "Cut corner on the right"
+    ]
+   ]
   }
  ],
  "cars": [
@@ -330,6 +366,22 @@
    "Honda Civic EP3 vent",
    [
     "cep3"
+   ],
+   "",
+   true
+  ],
+  [
+   "BMW 1 / 2 / 3 / 4 Series F-chassis centre vent",
+   [
+    "cfs"
+   ],
+   "",
+   true
+  ],
+  [
+   "VW Golf Mk6 side vent",
+   [
+    "c6"
    ],
    "",
    true

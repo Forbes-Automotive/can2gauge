@@ -17,6 +17,8 @@ Sizes for these were measured from pods other people have shared, then drawn fro
 - [Mazda MX-5 NA / NB round vent](mazda/mx5-na-nb-vent/README.md)
 - [MINI R50 / R52 / R53 round vent](mini/r53-vent/README.md)
 - [Honda Civic EP3 vent](honda/civic-ep3-vent/README.md)
+- [BMW 1 / 2 / 3 / 4 Series F-chassis centre vent](bmw/f-series-vent/README.md)
+- [VW Golf Mk6 side vent](vw/golf-mk6-vent/README.md)
 - [VW Golf Mk4 ashtray](vw/golf-mk4-ashtray/README.md)
 
 ## Everything else
