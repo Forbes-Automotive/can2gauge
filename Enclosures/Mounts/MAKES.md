@@ -12,6 +12,11 @@ Sizes for these were measured from pods other people have shared, then drawn fro
 - [Audi A3 8L vent](audi/a3-8l-vent/README.md)
 - [BMW E46 vent](bmw/e46-vent/README.md)
 - [Ford Fiesta Mk7 round vent](ford/fiesta-mk7-vent/README.md)
+- [Toyota GT86 / Subaru BRZ round vent](toyota/gt86-brz-vent/README.md)
+- [Audi TT 8N round vent](audi/tt-8n-vent/README.md)
+- [Mazda MX-5 NA / NB round vent](mazda/mx5-na-nb-vent/README.md)
+- [MINI R50 / R52 / R53 round vent](mini/r53-vent/README.md)
+- [Honda Civic EP3 vent](honda/civic-ep3-vent/README.md)
 - [VW Golf Mk4 ashtray](vw/golf-mk4-ashtray/README.md)
 
 ## Everything else

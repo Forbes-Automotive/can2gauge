@@ -82,6 +82,11 @@ The three gauge pod is in `pillar/3-gauge-heavy/`. It has two screws at each end
 | `audi/a3-8l-vent/` | Audi A3 8L vent. Has its own [README](audi/a3-8l-vent/README.md) | 2 x M3 x 8, no clamp bar |
 | `bmw/e46-vent/` | BMW E46 vent. Has its own [README](bmw/e46-vent/README.md) | 2 x M3 x 8, no clamp bar |
 | `ford/fiesta-mk7-vent/` | Ford Fiesta Mk7 round vent. Has its own [README](ford/fiesta-mk7-vent/README.md) | 2 x M3 x 8, no clamp bar |
+| `toyota/gt86-brz-vent/` | Toyota GT86 / Subaru BRZ round vent. Has its own [README](toyota/gt86-brz-vent/README.md) | 2 x M3 x 8, no clamp bar |
+| `audi/tt-8n-vent/` | Audi TT 8N round vent. Has its own [README](audi/tt-8n-vent/README.md) | 2 x M3 x 8, no clamp bar |
+| `mazda/mx5-na-nb-vent/` | Mazda MX-5 NA / NB round vent. Has its own [README](mazda/mx5-na-nb-vent/README.md) | 2 x M3 x 8, no clamp bar |
+| `mini/r53-vent/` | MINI R50 / R52 / R53 round vent. Has its own [README](mini/r53-vent/README.md) | 2 x M3 x 8, no clamp bar |
+| `honda/civic-ep3-vent/` | Honda Civic EP3 vent. Has its own [README](honda/civic-ep3-vent/README.md) | 2 x M3 x 8, no clamp bar |
 | `curve-gauges/` | Cards and strips for picking a curve. PLA is fine | none |
 
 STEP files are in `step/` for everything but the triple. The pods are there in one curve each, because the rest are the same model with a different radius.

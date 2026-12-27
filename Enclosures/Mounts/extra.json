@@ -155,6 +155,86 @@
      "Fiesta Mk7 vent"
     ]
    ]
+  },
+  {
+   "group": "Made for one car",
+   "id": "cgt",
+   "name": "GT86 / BRZ vent",
+   "up": "front",
+   "label": "Version",
+   "text": "Slides into the round vent and clicks in at each side.",
+   "fixings": "2 × M3 × 8 from behind into the gauge. No clamp bar needed",
+   "check": "Measure your vent first. This one is drawn for 81.4 mm at the front, 80.3 mm at the back, 21 mm deep. The two small nubs at the back sit on sprung tongues, so go in straight.",
+   "parts": [
+    [
+     "toyota/gt86-brz-vent/c2g_gt86-brz-vent.stl",
+     "GT86 / BRZ vent"
+    ]
+   ]
+  },
+  {
+   "group": "Made for one car",
+   "id": "ctt",
+   "name": "Audi TT 8N vent",
+   "up": "front",
+   "label": "Version",
+   "text": "Plugs into the round vent with a slim 87 mm flange. The gauge sits right against the flange.",
+   "fixings": "2 × M3 × 8 from behind into the gauge. No clamp bar needed, 2 loops of 3 mm O-ring cord",
+   "check": "Measure your vent first. This one is drawn for 82 mm bore, at least 23 mm deep. Grips on two loops of 3 mm O-ring cord. That vent will not blow as well.",
+   "parts": [
+    [
+     "audi/tt-8n-vent/c2g_tt-8n-vent.stl",
+     "Audi TT 8N vent"
+    ]
+   ]
+  },
+  {
+   "group": "Made for one car",
+   "id": "cmx",
+   "name": "MX-5 NA / NB vent",
+   "up": "front",
+   "label": "Version",
+   "text": "Replaces the whole eyeball vent. Two flats at the back take the original clips.",
+   "fixings": "2 × M3 × 8 from behind into the gauge. No clamp bar needed",
+   "check": "Measure your vent first. This one is drawn for 68.5 mm collar, 64 mm step, 58 mm across the flats. Line the flats up with the clips, left and right.",
+   "parts": [
+    [
+     "mazda/mx5-na-nb-vent/c2g_mx5-na-nb-vent.stl",
+     "MX-5 NA / NB vent"
+    ]
+   ]
+  },
+  {
+   "group": "Made for one car",
+   "id": "cr53",
+   "name": "MINI R53 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "Replaces the vent ball and uses its pivots, so it still tips a little.",
+   "fixings": "2 × M3 × 8 from behind into the gauge. No clamp bar needed",
+   "check": "Measure your vent first. This one is drawn for 80 mm ball, 40 mm long, 9 mm pivot tabs, 88 mm across. The gauge head is as wide as the ball, so it only tips until the head meets the trim. Check which way your pivot slots open before you print, the rounded end of each tab goes in first.",
+   "parts": [
+    [
+     "mini/r53-vent/c2g_r53-vent.stl",
+     "MINI R53 vent"
+    ]
+   ]
+  },
+  {
+   "group": "Made for one car",
+   "id": "cep3",
+   "name": "Civic EP3 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "Replaces the whole vent insert, with fins either side of the gauge.",
+   "fixings": "2 × M3 × 8 from behind into the gauge. No clamp bar needed",
+   "check": "Measure your vent first. This one is drawn for 84 × 71.2 × 30 mm. The two pins in the vent housing slide up the channels and click into the holes, top and bottom.",
+   "parts": [
+    [
+     "honda/civic-ep3-vent/c2g_civic-ep3-vent.stl",
+     "Civic EP3 vent"
+    ]
+   ]
   }
  ],
  "cars": [
@@ -210,6 +290,46 @@
    "Ford Fiesta Mk7 round vent",
    [
     "cf7"
+   ],
+   "",
+   true
+  ],
+  [
+   "Toyota GT86 / Subaru BRZ round vent",
+   [
+    "cgt"
+   ],
+   "",
+   true
+  ],
+  [
+   "Audi TT 8N round vent",
+   [
+    "ctt"
+   ],
+   "",
+   true
+  ],
+  [
+   "Mazda MX-5 NA / NB round vent",
+   [
+    "cmx"
+   ],
+   "",
+   true
+  ],
+  [
+   "MINI R50 / R52 / R53 round vent",
+   [
+    "cr53"
+   ],
+   "",
+   true
+  ],
+  [
+   "Honda Civic EP3 vent",
+   [
+    "cep3"
    ],
    "",
    true
