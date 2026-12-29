@@ -1,10 +1,21 @@
-# can2gauge mounts V1.1 (27 Dec 2026)
+# can2gauge mounts V1.2 (29 Dec 2026)
 
 Download a set, or pick single files from the [Mounts page](https://can2gauge.com/mounts/):
 
 - [Made for one car](zips/can2gauge_mounts_cars.zip): the vent pods and the Mk4 ashtray
 - [Universal](zips/can2gauge_mounts_universal.zip): radio slots, column, dash, panels, round vents, curve cards and shared parts
 - [Pillar pods](zips/can2gauge_mounts_pillar.zip): 1, 2 and 3 gauges. Get the universal set too, it has the clamp bar, caps and curve cards
+
+- [Built-in versions](zips/can2gauge_mounts_built-in.zip): everything except the pillar pods, which are too big for one zip. Pick those singly from the page or [the folder](built-in/pillar/)
+
+## Clamp-in or built in
+
+Every type comes two ways (apart from the Mk4 ashtray):
+
+- **Clamp-in:** the finished gauge drops in and clamps up. Nothing to take apart, and any 52 mm gauge fits. That's what the rest of this page covers.
+- **Built in:** the bare screen and board screw straight into the mount, for one clean face. You have to take the gauge apart. Files and steps are in [built-in](built-in/README.md).
+
+![built-in mounts](built-in/built-in_overview.png)
 
 Holders for the can2gauge: radio slots, panels, pillars, steering column, dash top and round vents. Laid out like the SpeedPulser speedo housings, one folder per type.
 

@@ -271,6 +271,2394 @@
      "Cut corner on the right"
     ]
    ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-dins",
+   "name": "Single DIN, click-in",
+   "up": "front",
+   "label": "Part",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. One flat face with the screens flush in it. Stands about 16mm out of the slot, against 31mm for the clamp-in one.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. M5 bolts or strap through the sides",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. You need the holder and its bezel. Check your heater controls, hazard switch and every gear.",
+   "parts": [
+    [
+     "built-in/din/c2gb_din_single_1-gauge_holder_print.stl",
+     "1 gauge, holder"
+    ],
+    [
+     "built-in/din/c2gb_din_single_1-gauge_bezel_print.stl",
+     "1 gauge, bezel"
+    ],
+    [
+     "built-in/din/c2gb_din_single_2-gauge_holder_print.stl",
+     "2 gauges, holder"
+    ],
+    [
+     "built-in/din/c2gb_din_single_2-gauge_bezel_print.stl",
+     "2 gauges, bezel"
+    ],
+    [
+     "din/c2g_din_single_3-gauge_CT2_holder_print.stl",
+     "3 gauges, holder"
+    ],
+    [
+     "din/c2g_din_single_3-gauge_CT2_bezel_print.stl",
+     "3 gauges, bezel"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-dinbs",
+   "name": "Single DIN, bracket mount",
+   "up": "front",
+   "label": "Part",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. For radios that bolt between two side brackets. The bezel hides the screws.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 4 × M3 × 4 inserts and 4 × M3 × 20 countersunk screws, M5 bolts",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. You need the face, its bezel and the sleeve.",
+   "parts": [
+    [
+     "built-in/din/bracket/c2gb_din_single_1-gauge_screw-on.stl",
+     "1 gauge, face"
+    ],
+    [
+     "built-in/din/bracket/c2gb_din_single_2-gauge_screw-on.stl",
+     "2 gauges, face"
+    ],
+    [
+     "built-in/din/c2gb_din_single_1-gauge_bezel_print.stl",
+     "1 gauge, bezel"
+    ],
+    [
+     "built-in/din/c2gb_din_single_2-gauge_bezel_print.stl",
+     "2 gauges, bezel"
+    ],
+    [
+     "din/bracket/c2g_din_single_sleeve.stl",
+     "Sleeve"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-dind",
+   "name": "Double DIN, click-in",
+   "up": "front",
+   "label": "Part",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. One flat face with the screens flush in it. Stands about 7mm out, against 20mm for the clamp-in one.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. M5 bolts or strap through the sides",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. You need the holder and its bezel. Check your heater controls, hazard switch and every gear.",
+   "parts": [
+    [
+     "built-in/din/c2gb_din_double_1-gauge_holder_print.stl",
+     "1 gauge, holder"
+    ],
+    [
+     "built-in/din/c2gb_din_double_1-gauge_bezel_print.stl",
+     "1 gauge, bezel"
+    ],
+    [
+     "built-in/din/c2gb_din_double_2-gauge_holder_print.stl",
+     "2 gauges, holder"
+    ],
+    [
+     "built-in/din/c2gb_din_double_2-gauge_bezel_print.stl",
+     "2 gauges, bezel"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-dinbd",
+   "name": "Double DIN, bracket mount",
+   "up": "front",
+   "label": "Part",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. For radios that bolt between two side brackets. The bezel hides the screws.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 4 × M3 × 4 inserts and 4 × M3 × 12 countersunk screws, M5 bolts",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. You need the face, its bezel and the sleeve.",
+   "parts": [
+    [
+     "built-in/din/bracket/c2gb_din_double_1-gauge_screw-on.stl",
+     "1 gauge, face"
+    ],
+    [
+     "built-in/din/bracket/c2gb_din_double_2-gauge_screw-on.stl",
+     "2 gauges, face"
+    ],
+    [
+     "built-in/din/c2gb_din_double_1-gauge_bezel_print.stl",
+     "1 gauge, bezel"
+    ],
+    [
+     "built-in/din/c2gb_din_double_2-gauge_bezel_print.stl",
+     "2 gauges, bezel"
+    ],
+    [
+     "din/bracket/c2g_din_double_sleeve.stl",
+     "Sleeve"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-p1r",
+   "name": "Pillar, 1 gauge, driver's right",
+   "up": "front",
+   "label": "Curve and bend along the pillar",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. For the pillar on the driver's right. The screens are turned 30° so they read upright on a sloping pillar, and Rotation Trim in the gauge settings does 15° more either way. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 2 × countersunk screws, 2 pillar caps",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Never fit one over a curtain airbag. Check the handbook, not just the trim marking. 5 walls and 50% infill.",
+   "parts": [
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R75_straight.stl",
+     "R75, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R75_bow2000.stl",
+     "R75, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R75_bow1000.stl",
+     "R75, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R75_bow750.stl",
+     "R75, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_flat_straight.stl",
+     "Flat, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_flat_bow2000.stl",
+     "Flat, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_flat_bow1000.stl",
+     "Flat, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_flat_bow750.stl",
+     "Flat, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R450_straight.stl",
+     "R450, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R450_bow2000.stl",
+     "R450, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R450_bow1000.stl",
+     "R450, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R450_bow750.stl",
+     "R450, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R225_straight.stl",
+     "R225, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R225_bow2000.stl",
+     "R225, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R225_bow1000.stl",
+     "R225, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R225_bow750.stl",
+     "R225, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R150_straight.stl",
+     "R150, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R150_bow2000.stl",
+     "R150, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R150_bow1000.stl",
+     "R150, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R150_bow750.stl",
+     "R150, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R112_straight.stl",
+     "R112, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R112_bow2000.stl",
+     "R112, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R112_bow1000.stl",
+     "R112, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R112_bow750.stl",
+     "R112, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R90_straight.stl",
+     "R90, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R90_bow2000.stl",
+     "R90, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R90_bow1000.stl",
+     "R90, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R90_bow750.stl",
+     "R90, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R64_straight.stl",
+     "R64, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R64_bow2000.stl",
+     "R64, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R64_bow1000.stl",
+     "R64, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R64_bow750.stl",
+     "R64, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R56_straight.stl",
+     "R56, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R56_bow2000.stl",
+     "R56, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R56_bow1000.stl",
+     "R56, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R56_bow750.stl",
+     "R56, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R50_straight.stl",
+     "R50, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R50_bow2000.stl",
+     "R50, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R50_bow1000.stl",
+     "R50, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R50_bow750.stl",
+     "R50, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R45_straight.stl",
+     "R45, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R45_bow2000.stl",
+     "R45, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R45_bow1000.stl",
+     "R45, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R45_bow750.stl",
+     "R45, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R41_straight.stl",
+     "R41, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R41_bow2000.stl",
+     "R41, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R41_bow1000.stl",
+     "R41, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_R41_bow750.stl",
+     "R41, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_hollow-R450_straight.stl",
+     "Hollow R450, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_hollow-R225_straight.stl",
+     "Hollow R225, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_hollow-R150_straight.stl",
+     "Hollow R150, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_right_hollow-R112_straight.stl",
+     "Hollow R112, straight"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-p1l",
+   "name": "Pillar, 1 gauge, driver's left",
+   "up": "front",
+   "label": "Curve and bend along the pillar",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. For the pillar on the driver's left. The screens are turned 30° so they read upright on a sloping pillar, and Rotation Trim in the gauge settings does 15° more either way. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 2 × countersunk screws, 2 pillar caps",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Never fit one over a curtain airbag. Check the handbook, not just the trim marking. 5 walls and 50% infill.",
+   "parts": [
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R75_straight.stl",
+     "R75, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R75_bow2000.stl",
+     "R75, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R75_bow1000.stl",
+     "R75, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R75_bow750.stl",
+     "R75, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_flat_straight.stl",
+     "Flat, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_flat_bow2000.stl",
+     "Flat, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_flat_bow1000.stl",
+     "Flat, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_flat_bow750.stl",
+     "Flat, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R450_straight.stl",
+     "R450, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R450_bow2000.stl",
+     "R450, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R450_bow1000.stl",
+     "R450, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R450_bow750.stl",
+     "R450, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R225_straight.stl",
+     "R225, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R225_bow2000.stl",
+     "R225, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R225_bow1000.stl",
+     "R225, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R225_bow750.stl",
+     "R225, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R150_straight.stl",
+     "R150, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R150_bow2000.stl",
+     "R150, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R150_bow1000.stl",
+     "R150, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R150_bow750.stl",
+     "R150, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R112_straight.stl",
+     "R112, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R112_bow2000.stl",
+     "R112, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R112_bow1000.stl",
+     "R112, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R112_bow750.stl",
+     "R112, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R90_straight.stl",
+     "R90, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R90_bow2000.stl",
+     "R90, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R90_bow1000.stl",
+     "R90, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R90_bow750.stl",
+     "R90, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R64_straight.stl",
+     "R64, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R64_bow2000.stl",
+     "R64, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R64_bow1000.stl",
+     "R64, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R64_bow750.stl",
+     "R64, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R56_straight.stl",
+     "R56, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R56_bow2000.stl",
+     "R56, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R56_bow1000.stl",
+     "R56, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R56_bow750.stl",
+     "R56, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R50_straight.stl",
+     "R50, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R50_bow2000.stl",
+     "R50, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R50_bow1000.stl",
+     "R50, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R50_bow750.stl",
+     "R50, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R45_straight.stl",
+     "R45, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R45_bow2000.stl",
+     "R45, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R45_bow1000.stl",
+     "R45, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R45_bow750.stl",
+     "R45, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R41_straight.stl",
+     "R41, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R41_bow2000.stl",
+     "R41, bend 2000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R41_bow1000.stl",
+     "R41, bend 1000"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_R41_bow750.stl",
+     "R41, bend 750"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_hollow-R450_straight.stl",
+     "Hollow R450, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_hollow-R225_straight.stl",
+     "Hollow R225, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_hollow-R150_straight.stl",
+     "Hollow R150, straight"
+    ],
+    [
+     "built-in/pillar/1-gauge/c2gb_pillar_1-gauge_left_hollow-R112_straight.stl",
+     "Hollow R112, straight"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-p2r",
+   "name": "Pillar, 2 gauges, driver's right",
+   "up": "front",
+   "label": "Curve and bend along the pillar",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. For the pillar on the driver's right. The screens are turned 30° so they read upright on a sloping pillar, and Rotation Trim in the gauge settings does 15° more either way. Add the front bezel at the bottom of the list.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 2 × countersunk screws, 2 pillar caps",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Never fit one over a curtain airbag. Check the handbook, not just the trim marking. 5 walls and 50% infill.",
+   "parts": [
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R75_straight.stl",
+     "R75, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R75_bow4000.stl",
+     "R75, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R75_bow2000.stl",
+     "R75, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R75_bow1333.stl",
+     "R75, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R75_bow1000.stl",
+     "R75, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_flat_straight.stl",
+     "Flat, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_flat_bow4000.stl",
+     "Flat, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_flat_bow2000.stl",
+     "Flat, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_flat_bow1333.stl",
+     "Flat, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_flat_bow1000.stl",
+     "Flat, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R450_straight.stl",
+     "R450, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R450_bow4000.stl",
+     "R450, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R450_bow2000.stl",
+     "R450, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R450_bow1333.stl",
+     "R450, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R450_bow1000.stl",
+     "R450, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R225_straight.stl",
+     "R225, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R225_bow4000.stl",
+     "R225, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R225_bow2000.stl",
+     "R225, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R225_bow1333.stl",
+     "R225, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R225_bow1000.stl",
+     "R225, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R150_straight.stl",
+     "R150, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R150_bow4000.stl",
+     "R150, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R150_bow2000.stl",
+     "R150, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R150_bow1333.stl",
+     "R150, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R150_bow1000.stl",
+     "R150, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R112_straight.stl",
+     "R112, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R112_bow4000.stl",
+     "R112, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R112_bow2000.stl",
+     "R112, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R112_bow1333.stl",
+     "R112, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R112_bow1000.stl",
+     "R112, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R90_straight.stl",
+     "R90, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R90_bow4000.stl",
+     "R90, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R90_bow2000.stl",
+     "R90, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R90_bow1333.stl",
+     "R90, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R90_bow1000.stl",
+     "R90, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R64_straight.stl",
+     "R64, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R64_bow4000.stl",
+     "R64, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R64_bow2000.stl",
+     "R64, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R64_bow1333.stl",
+     "R64, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R64_bow1000.stl",
+     "R64, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R56_straight.stl",
+     "R56, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R56_bow4000.stl",
+     "R56, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R56_bow2000.stl",
+     "R56, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R56_bow1333.stl",
+     "R56, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R56_bow1000.stl",
+     "R56, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R50_straight.stl",
+     "R50, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R50_bow4000.stl",
+     "R50, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R50_bow2000.stl",
+     "R50, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R50_bow1333.stl",
+     "R50, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R50_bow1000.stl",
+     "R50, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R45_straight.stl",
+     "R45, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R45_bow4000.stl",
+     "R45, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R45_bow2000.stl",
+     "R45, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R45_bow1333.stl",
+     "R45, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R45_bow1000.stl",
+     "R45, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R41_straight.stl",
+     "R41, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R41_bow4000.stl",
+     "R41, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R41_bow2000.stl",
+     "R41, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R41_bow1333.stl",
+     "R41, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_R41_bow1000.stl",
+     "R41, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_hollow-R450_straight.stl",
+     "Hollow R450, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_hollow-R225_straight.stl",
+     "Hollow R225, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_hollow-R150_straight.stl",
+     "Hollow R150, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_right_hollow-R112_straight.stl",
+     "Hollow R112, straight"
+    ],
+    [
+     "built-in/common/c2gb_bezel_2-gauge.stl",
+     "Front bezel, print one"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-p2l",
+   "name": "Pillar, 2 gauges, driver's left",
+   "up": "front",
+   "label": "Curve and bend along the pillar",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. For the pillar on the driver's left. The screens are turned 30° so they read upright on a sloping pillar, and Rotation Trim in the gauge settings does 15° more either way. Add the front bezel at the bottom of the list.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 2 × countersunk screws, 2 pillar caps",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Never fit one over a curtain airbag. Check the handbook, not just the trim marking. 5 walls and 50% infill.",
+   "parts": [
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R75_straight.stl",
+     "R75, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R75_bow4000.stl",
+     "R75, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R75_bow2000.stl",
+     "R75, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R75_bow1333.stl",
+     "R75, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R75_bow1000.stl",
+     "R75, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_flat_straight.stl",
+     "Flat, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_flat_bow4000.stl",
+     "Flat, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_flat_bow2000.stl",
+     "Flat, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_flat_bow1333.stl",
+     "Flat, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_flat_bow1000.stl",
+     "Flat, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R450_straight.stl",
+     "R450, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R450_bow4000.stl",
+     "R450, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R450_bow2000.stl",
+     "R450, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R450_bow1333.stl",
+     "R450, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R450_bow1000.stl",
+     "R450, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R225_straight.stl",
+     "R225, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R225_bow4000.stl",
+     "R225, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R225_bow2000.stl",
+     "R225, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R225_bow1333.stl",
+     "R225, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R225_bow1000.stl",
+     "R225, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R150_straight.stl",
+     "R150, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R150_bow4000.stl",
+     "R150, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R150_bow2000.stl",
+     "R150, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R150_bow1333.stl",
+     "R150, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R150_bow1000.stl",
+     "R150, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R112_straight.stl",
+     "R112, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R112_bow4000.stl",
+     "R112, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R112_bow2000.stl",
+     "R112, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R112_bow1333.stl",
+     "R112, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R112_bow1000.stl",
+     "R112, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R90_straight.stl",
+     "R90, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R90_bow4000.stl",
+     "R90, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R90_bow2000.stl",
+     "R90, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R90_bow1333.stl",
+     "R90, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R90_bow1000.stl",
+     "R90, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R64_straight.stl",
+     "R64, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R64_bow4000.stl",
+     "R64, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R64_bow2000.stl",
+     "R64, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R64_bow1333.stl",
+     "R64, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R64_bow1000.stl",
+     "R64, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R56_straight.stl",
+     "R56, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R56_bow4000.stl",
+     "R56, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R56_bow2000.stl",
+     "R56, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R56_bow1333.stl",
+     "R56, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R56_bow1000.stl",
+     "R56, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R50_straight.stl",
+     "R50, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R50_bow4000.stl",
+     "R50, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R50_bow2000.stl",
+     "R50, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R50_bow1333.stl",
+     "R50, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R50_bow1000.stl",
+     "R50, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R45_straight.stl",
+     "R45, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R45_bow4000.stl",
+     "R45, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R45_bow2000.stl",
+     "R45, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R45_bow1333.stl",
+     "R45, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R45_bow1000.stl",
+     "R45, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R41_straight.stl",
+     "R41, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R41_bow4000.stl",
+     "R41, bend 4000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R41_bow2000.stl",
+     "R41, bend 2000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R41_bow1333.stl",
+     "R41, bend 1333"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_R41_bow1000.stl",
+     "R41, bend 1000"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_hollow-R450_straight.stl",
+     "Hollow R450, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_hollow-R225_straight.stl",
+     "Hollow R225, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_hollow-R150_straight.stl",
+     "Hollow R150, straight"
+    ],
+    [
+     "built-in/pillar/2-gauge/c2gb_pillar_2-gauge_left_hollow-R112_straight.stl",
+     "Hollow R112, straight"
+    ],
+    [
+     "built-in/common/c2gb_bezel_2-gauge.stl",
+     "Front bezel, print one"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-p3r",
+   "name": "Pillar, 3 gauges, driver's right",
+   "up": "front",
+   "label": "Curve and bend along the pillar",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. For the pillar on the driver's right. The screens are turned 30° so they read upright on a sloping pillar, and Rotation Trim in the gauge settings does 15° more either way. Add the front bezel at the bottom of the list.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 4 × pan head screws with 9mm washers, 4 pillar caps",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Never fit one over a curtain airbag. Check the handbook, not just the trim marking. 6 walls and 100% infill.",
+   "parts": [
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R75_straight.stl",
+     "R75, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R75_bow4000.stl",
+     "R75, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R75_bow2000.stl",
+     "R75, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R75_bow1333.stl",
+     "R75, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R75_bow1000.stl",
+     "R75, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_flat_straight.stl",
+     "Flat, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_flat_bow4000.stl",
+     "Flat, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_flat_bow2000.stl",
+     "Flat, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_flat_bow1333.stl",
+     "Flat, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_flat_bow1000.stl",
+     "Flat, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R450_straight.stl",
+     "R450, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R450_bow4000.stl",
+     "R450, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R450_bow2000.stl",
+     "R450, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R450_bow1333.stl",
+     "R450, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R450_bow1000.stl",
+     "R450, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R225_straight.stl",
+     "R225, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R225_bow4000.stl",
+     "R225, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R225_bow2000.stl",
+     "R225, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R225_bow1333.stl",
+     "R225, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R225_bow1000.stl",
+     "R225, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R150_straight.stl",
+     "R150, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R150_bow4000.stl",
+     "R150, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R150_bow2000.stl",
+     "R150, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R150_bow1333.stl",
+     "R150, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R150_bow1000.stl",
+     "R150, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R112_straight.stl",
+     "R112, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R112_bow4000.stl",
+     "R112, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R112_bow2000.stl",
+     "R112, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R112_bow1333.stl",
+     "R112, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R112_bow1000.stl",
+     "R112, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R90_straight.stl",
+     "R90, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R90_bow4000.stl",
+     "R90, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R90_bow2000.stl",
+     "R90, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R90_bow1333.stl",
+     "R90, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R90_bow1000.stl",
+     "R90, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R64_straight.stl",
+     "R64, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R64_bow4000.stl",
+     "R64, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R64_bow2000.stl",
+     "R64, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R64_bow1333.stl",
+     "R64, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R64_bow1000.stl",
+     "R64, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R56_straight.stl",
+     "R56, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R56_bow4000.stl",
+     "R56, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R56_bow2000.stl",
+     "R56, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R56_bow1333.stl",
+     "R56, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R56_bow1000.stl",
+     "R56, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R50_straight.stl",
+     "R50, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R50_bow4000.stl",
+     "R50, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R50_bow2000.stl",
+     "R50, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R50_bow1333.stl",
+     "R50, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R50_bow1000.stl",
+     "R50, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R45_straight.stl",
+     "R45, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R45_bow4000.stl",
+     "R45, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R45_bow2000.stl",
+     "R45, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R45_bow1333.stl",
+     "R45, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R45_bow1000.stl",
+     "R45, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R41_straight.stl",
+     "R41, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R41_bow4000.stl",
+     "R41, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R41_bow2000.stl",
+     "R41, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R41_bow1333.stl",
+     "R41, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_R41_bow1000.stl",
+     "R41, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_hollow-R450_straight.stl",
+     "Hollow R450, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_hollow-R225_straight.stl",
+     "Hollow R225, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_hollow-R150_straight.stl",
+     "Hollow R150, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_right_hollow-R112_straight.stl",
+     "Hollow R112, straight"
+    ],
+    [
+     "built-in/common/c2gb_bezel_3-gauge.stl",
+     "Front bezel, print one"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-p3l",
+   "name": "Pillar, 3 gauges, driver's left",
+   "up": "front",
+   "label": "Curve and bend along the pillar",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. For the pillar on the driver's left. The screens are turned 30° so they read upright on a sloping pillar, and Rotation Trim in the gauge settings does 15° more either way. Add the front bezel at the bottom of the list.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 4 × pan head screws with 9mm washers, 4 pillar caps",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Never fit one over a curtain airbag. Check the handbook, not just the trim marking. 6 walls and 100% infill.",
+   "parts": [
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R75_straight.stl",
+     "R75, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R75_bow4000.stl",
+     "R75, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R75_bow2000.stl",
+     "R75, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R75_bow1333.stl",
+     "R75, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R75_bow1000.stl",
+     "R75, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_flat_straight.stl",
+     "Flat, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_flat_bow4000.stl",
+     "Flat, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_flat_bow2000.stl",
+     "Flat, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_flat_bow1333.stl",
+     "Flat, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_flat_bow1000.stl",
+     "Flat, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R450_straight.stl",
+     "R450, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R450_bow4000.stl",
+     "R450, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R450_bow2000.stl",
+     "R450, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R450_bow1333.stl",
+     "R450, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R450_bow1000.stl",
+     "R450, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R225_straight.stl",
+     "R225, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R225_bow4000.stl",
+     "R225, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R225_bow2000.stl",
+     "R225, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R225_bow1333.stl",
+     "R225, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R225_bow1000.stl",
+     "R225, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R150_straight.stl",
+     "R150, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R150_bow4000.stl",
+     "R150, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R150_bow2000.stl",
+     "R150, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R150_bow1333.stl",
+     "R150, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R150_bow1000.stl",
+     "R150, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R112_straight.stl",
+     "R112, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R112_bow4000.stl",
+     "R112, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R112_bow2000.stl",
+     "R112, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R112_bow1333.stl",
+     "R112, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R112_bow1000.stl",
+     "R112, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R90_straight.stl",
+     "R90, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R90_bow4000.stl",
+     "R90, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R90_bow2000.stl",
+     "R90, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R90_bow1333.stl",
+     "R90, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R90_bow1000.stl",
+     "R90, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R64_straight.stl",
+     "R64, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R64_bow4000.stl",
+     "R64, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R64_bow2000.stl",
+     "R64, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R64_bow1333.stl",
+     "R64, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R64_bow1000.stl",
+     "R64, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R56_straight.stl",
+     "R56, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R56_bow4000.stl",
+     "R56, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R56_bow2000.stl",
+     "R56, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R56_bow1333.stl",
+     "R56, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R56_bow1000.stl",
+     "R56, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R50_straight.stl",
+     "R50, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R50_bow4000.stl",
+     "R50, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R50_bow2000.stl",
+     "R50, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R50_bow1333.stl",
+     "R50, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R50_bow1000.stl",
+     "R50, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R45_straight.stl",
+     "R45, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R45_bow4000.stl",
+     "R45, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R45_bow2000.stl",
+     "R45, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R45_bow1333.stl",
+     "R45, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R45_bow1000.stl",
+     "R45, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R41_straight.stl",
+     "R41, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R41_bow4000.stl",
+     "R41, bend 4000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R41_bow2000.stl",
+     "R41, bend 2000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R41_bow1333.stl",
+     "R41, bend 1333"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_R41_bow1000.stl",
+     "R41, bend 1000"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_hollow-R450_straight.stl",
+     "Hollow R450, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_hollow-R225_straight.stl",
+     "Hollow R225, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_hollow-R150_straight.stl",
+     "Hollow R150, straight"
+    ],
+    [
+     "built-in/pillar/3-gauge/c2gb_pillar_3-gauge_left_hollow-R112_straight.stl",
+     "Hollow R112, straight"
+    ],
+    [
+     "built-in/common/c2gb_bezel_3-gauge.stl",
+     "Front bezel, print one"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-col1",
+   "name": "Column, 1 gauge",
+   "up": "front",
+   "label": "Curve",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Sits on the column cowl, tilted up 10°, with a push-in back cover. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 2 × countersunk screws, 2 flat caps",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Make sure you can still see the speedo and warning lights. Keep clear of the stalks, the column adjuster and any knee airbag. 5 walls and 50% infill.",
+   "parts": [
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_R75.stl",
+     "R75"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_flat.stl",
+     "Flat"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_R450.stl",
+     "R450"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_R225.stl",
+     "R225"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_R150.stl",
+     "R150"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_R112.stl",
+     "R112"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_R90.stl",
+     "R90"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_R64.stl",
+     "R64"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_R56.stl",
+     "R56"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_R50.stl",
+     "R50"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_R45.stl",
+     "R45"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_R41.stl",
+     "R41"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_hollow-R450.stl",
+     "Hollow R450"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_hollow-R225.stl",
+     "Hollow R225"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_hollow-R150.stl",
+     "Hollow R150"
+    ],
+    [
+     "built-in/column/1-gauge/c2gb_column_1-gauge_hollow-R112.stl",
+     "Hollow R112"
+    ],
+    [
+     "built-in/common/c2gb_back-cover_column_1-gauge.stl",
+     "Back cover"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-col2",
+   "name": "Column, 2 gauges",
+   "up": "front",
+   "label": "Curve",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Sits on the column cowl, tilted up 10°, with a push-in back cover. Add the bezel and cover at the bottom of the list. 149mm wide, 17mm less than the clamp-in one.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 2 × countersunk screws, 2 flat caps",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Make sure you can still see the speedo and warning lights. Keep clear of the stalks, the column adjuster and any knee airbag. 5 walls and 50% infill.",
+   "parts": [
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_R75.stl",
+     "R75"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_flat.stl",
+     "Flat"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_R450.stl",
+     "R450"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_R225.stl",
+     "R225"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_R150.stl",
+     "R150"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_R112.stl",
+     "R112"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_R90.stl",
+     "R90"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_R64.stl",
+     "R64"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_R56.stl",
+     "R56"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_R50.stl",
+     "R50"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_R45.stl",
+     "R45"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_R41.stl",
+     "R41"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_hollow-R450.stl",
+     "Hollow R450"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_hollow-R225.stl",
+     "Hollow R225"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_hollow-R150.stl",
+     "Hollow R150"
+    ],
+    [
+     "built-in/column/2-gauge/c2gb_column_2-gauge_hollow-R112.stl",
+     "Hollow R112"
+    ],
+    [
+     "built-in/common/c2gb_bezel_2-gauge.stl",
+     "Front bezel, print one"
+    ],
+    [
+     "built-in/common/c2gb_back-cover_column_2-gauge.stl",
+     "Back cover"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-dash1",
+   "name": "Dash top, 1 gauge",
+   "up": "front",
+   "label": "Curve",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Fixed pod with a push-in back cover, so it looks finished through the windscreen too. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 2 × countersunk screws, 2 flat caps",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Keep it off the passenger airbag lid and out of your view of the road. 5 walls and 50% infill.",
+   "parts": [
+    [
+     "built-in/dash/1-gauge/c2gb_dash_1-gauge_flat.stl",
+     "Flat"
+    ],
+    [
+     "built-in/dash/1-gauge/c2gb_dash_1-gauge_R2000.stl",
+     "R2000"
+    ],
+    [
+     "built-in/dash/1-gauge/c2gb_dash_1-gauge_R1000.stl",
+     "R1000"
+    ],
+    [
+     "built-in/dash/1-gauge/c2gb_dash_1-gauge_R650.stl",
+     "R650"
+    ],
+    [
+     "built-in/dash/1-gauge/c2gb_dash_1-gauge_R500.stl",
+     "R500"
+    ],
+    [
+     "built-in/dash/1-gauge/c2gb_dash_1-gauge_R400.stl",
+     "R400"
+    ],
+    [
+     "built-in/dash/1-gauge/c2gb_dash_1-gauge_R330.stl",
+     "R330"
+    ],
+    [
+     "built-in/dash/1-gauge/c2gb_dash_1-gauge_hollow-R2000.stl",
+     "Hollow R2000"
+    ],
+    [
+     "built-in/dash/1-gauge/c2gb_dash_1-gauge_hollow-R1000.stl",
+     "Hollow R1000"
+    ],
+    [
+     "built-in/dash/1-gauge/c2gb_dash_1-gauge_hollow-R650.stl",
+     "Hollow R650"
+    ],
+    [
+     "built-in/dash/1-gauge/c2gb_dash_1-gauge_hollow-R500.stl",
+     "Hollow R500"
+    ],
+    [
+     "built-in/dash/1-gauge/c2gb_dash_1-gauge_hollow-R400.stl",
+     "Hollow R400"
+    ],
+    [
+     "built-in/common/c2gb_back-cover_dash_1-gauge.stl",
+     "Back cover"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-dash2",
+   "name": "Dash top, 2 gauges",
+   "up": "front",
+   "label": "Curve",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Fixed pod with a push-in back cover, so it looks finished through the windscreen too. Add the bezel and cover at the bottom of the list.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 2 × countersunk screws, 2 flat caps",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Keep it off the passenger airbag lid and out of your view of the road. 5 walls and 50% infill.",
+   "parts": [
+    [
+     "built-in/dash/2-gauge/c2gb_dash_2-gauge_flat.stl",
+     "Flat"
+    ],
+    [
+     "built-in/dash/2-gauge/c2gb_dash_2-gauge_R2000.stl",
+     "R2000"
+    ],
+    [
+     "built-in/dash/2-gauge/c2gb_dash_2-gauge_R1000.stl",
+     "R1000"
+    ],
+    [
+     "built-in/dash/2-gauge/c2gb_dash_2-gauge_R650.stl",
+     "R650"
+    ],
+    [
+     "built-in/dash/2-gauge/c2gb_dash_2-gauge_R500.stl",
+     "R500"
+    ],
+    [
+     "built-in/dash/2-gauge/c2gb_dash_2-gauge_R400.stl",
+     "R400"
+    ],
+    [
+     "built-in/dash/2-gauge/c2gb_dash_2-gauge_R330.stl",
+     "R330"
+    ],
+    [
+     "built-in/dash/2-gauge/c2gb_dash_2-gauge_hollow-R2000.stl",
+     "Hollow R2000"
+    ],
+    [
+     "built-in/dash/2-gauge/c2gb_dash_2-gauge_hollow-R1000.stl",
+     "Hollow R1000"
+    ],
+    [
+     "built-in/dash/2-gauge/c2gb_dash_2-gauge_hollow-R650.stl",
+     "Hollow R650"
+    ],
+    [
+     "built-in/dash/2-gauge/c2gb_dash_2-gauge_hollow-R500.stl",
+     "Hollow R500"
+    ],
+    [
+     "built-in/dash/2-gauge/c2gb_dash_2-gauge_hollow-R400.stl",
+     "Hollow R400"
+    ],
+    [
+     "built-in/common/c2gb_bezel_2-gauge.stl",
+     "Front bezel, print one"
+    ],
+    [
+     "built-in/common/c2gb_back-cover_dash_2-gauge.stl",
+     "Back cover"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-dash3",
+   "name": "Dash top, 3 gauges",
+   "up": "front",
+   "label": "Curve",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Fixed pod with a push-in back cover, so it looks finished through the windscreen too. Add the bezel and cover at the bottom of the list.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 2 × countersunk screws, 2 flat caps",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Keep it off the passenger airbag lid and out of your view of the road. 5 walls and 50% infill.",
+   "parts": [
+    [
+     "built-in/dash/3-gauge/c2gb_dash_3-gauge_flat.stl",
+     "Flat"
+    ],
+    [
+     "built-in/dash/3-gauge/c2gb_dash_3-gauge_R2000.stl",
+     "R2000"
+    ],
+    [
+     "built-in/dash/3-gauge/c2gb_dash_3-gauge_R1000.stl",
+     "R1000"
+    ],
+    [
+     "built-in/dash/3-gauge/c2gb_dash_3-gauge_R650.stl",
+     "R650"
+    ],
+    [
+     "built-in/dash/3-gauge/c2gb_dash_3-gauge_R500.stl",
+     "R500"
+    ],
+    [
+     "built-in/dash/3-gauge/c2gb_dash_3-gauge_R400.stl",
+     "R400"
+    ],
+    [
+     "built-in/dash/3-gauge/c2gb_dash_3-gauge_R330.stl",
+     "R330"
+    ],
+    [
+     "built-in/dash/3-gauge/c2gb_dash_3-gauge_hollow-R2000.stl",
+     "Hollow R2000"
+    ],
+    [
+     "built-in/dash/3-gauge/c2gb_dash_3-gauge_hollow-R1000.stl",
+     "Hollow R1000"
+    ],
+    [
+     "built-in/dash/3-gauge/c2gb_dash_3-gauge_hollow-R650.stl",
+     "Hollow R650"
+    ],
+    [
+     "built-in/dash/3-gauge/c2gb_dash_3-gauge_hollow-R500.stl",
+     "Hollow R500"
+    ],
+    [
+     "built-in/dash/3-gauge/c2gb_dash_3-gauge_hollow-R400.stl",
+     "Hollow R400"
+    ],
+    [
+     "built-in/common/c2gb_bezel_3-gauge.stl",
+     "Front bezel, print one"
+    ],
+    [
+     "built-in/common/c2gb_back-cover_dash_3-gauge.stl",
+     "Back cover"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-sw",
+   "name": "Dash top swivel cup",
+   "up": "front",
+   "label": "Part",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Goes on the same base and stalk as the clamp-in swivel, get those from Dash top swivel. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. M5 × 30 and an M5 nyloc nut, plus the base and stalk fixings",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Keep it off the passenger airbag lid and out of your view of the road.",
+   "parts": [
+    [
+     "built-in/dash/swivel/c2gb_dash-swivel_cup.stl",
+     "Cup"
+    ],
+    [
+     "built-in/common/c2gb_back-cover_1-gauge_swivel.stl",
+     "Back cover"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-flush",
+   "name": "Flush panel",
+   "up": "front",
+   "label": "Gauges",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Covers your own cut-out: a 78mm hole for one, or a round-ended slot 148 × 78mm for two and 218 × 78mm for three. One gauge uses its own twist-on bezel.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 4 × M4 × 16 countersunk screws, 4 flat caps",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Leave 40mm of depth behind it. Check what is there before you cut.",
+   "parts": [
+    [
+     "built-in/panel/c2gb_panel_flush_1-gauge.stl",
+     "1 gauge"
+    ],
+    [
+     "built-in/panel/c2gb_panel_flush_2-gauge.stl",
+     "2 gauges"
+    ],
+    [
+     "built-in/panel/c2gb_panel_flush_3-gauge.stl",
+     "3 gauges"
+    ],
+    [
+     "built-in/common/c2gb_bezel_2-gauge.stl",
+     "2 gauge bezel"
+    ],
+    [
+     "built-in/common/c2gb_bezel_3-gauge.stl",
+     "3 gauge bezel"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-under",
+   "name": "Under-dash panel",
+   "up": "front",
+   "label": "Gauges",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Hangs under the dash, tilted up 12°. One gauge uses its own twist-on bezel.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 2 × M5 or No. 10 × 20 countersunk screws, 2 flat caps",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Keep it clear of your knees and any knee airbag.",
+   "parts": [
+    [
+     "built-in/panel/c2gb_panel_underdash_1-gauge.stl",
+     "1 gauge"
+    ],
+    [
+     "built-in/panel/c2gb_panel_underdash_2-gauge.stl",
+     "2 gauges"
+    ],
+    [
+     "built-in/panel/c2gb_panel_underdash_3-gauge.stl",
+     "3 gauges"
+    ],
+    [
+     "built-in/common/c2gb_bezel_2-gauge.stl",
+     "2 gauge bezel"
+    ],
+    [
+     "built-in/common/c2gb_bezel_3-gauge.stl",
+     "3 gauge bezel"
+    ]
+   ]
+  },
+  {
+   "group": "Built in: bare screen and board",
+   "id": "b-vent",
+   "name": "Round vent",
+   "up": "front",
+   "label": "Vent bore",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. One piece, no separate cup or spigot. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 2 loops of 3mm O-ring cord",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Measure across the bare opening and pick the nearest. That vent will not blow any more.",
+   "parts": [
+    [
+     "built-in/vent-round/c2gb_vent-round_75mm.stl",
+     "75 mm"
+    ],
+    [
+     "built-in/vent-round/c2gb_vent-round_60mm.stl",
+     "60 mm"
+    ],
+    [
+     "built-in/vent-round/c2gb_vent-round_65mm.stl",
+     "65 mm"
+    ],
+    [
+     "built-in/vent-round/c2gb_vent-round_70mm.stl",
+     "70 mm"
+    ],
+    [
+     "built-in/vent-round/c2gb_vent-round_80mm.stl",
+     "80 mm"
+    ],
+    [
+     "built-in/vent-round/c2gb_vent-round_85mm.stl",
+     "85 mm"
+    ],
+    [
+     "built-in/vent-round/c2gb_vent-round_90mm.stl",
+     "90 mm"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-c3",
+   "name": "Golf Mk3 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Replaces the insert in the centre vent, with air slots next to the gauge. About 13mm slimmer than the clamp-in one. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. No clamp bar",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Measure your vent first. This one is drawn for 114.5 × 64.4 × 28 mm. The body is 114.1 × about 64 mm at its widest. It swings in the way the original insert does.",
+   "parts": [
+    [
+     "built-in/cars/vw/golf-mk3-vent/c2gb_golf-mk3-vent_gauge-right.stl",
+     "Gauge on the right"
+    ],
+    [
+     "built-in/cars/vw/golf-mk3-vent/c2gb_golf-mk3-vent_gauge-left.stl",
+     "Gauge on the left"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-c4",
+   "name": "Golf Mk4 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Replaces the vent box, with air slots next to the gauge. About 13mm slimmer than the clamp-in one. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. No clamp bar",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Measure your vent first. This one is drawn for 90.75 × 56 × 25 mm, pivots 7.6 and 5.9 mm, 10 mm back from the face. Tip the big pivot in first, then press the other side. That wall is a thin strip that springs in about 3 mm.",
+   "parts": [
+    [
+     "built-in/cars/vw/golf-mk4-vent/c2gb_golf-mk4-vent_gauge-right.stl",
+     "Gauge on the right"
+    ],
+    [
+     "built-in/cars/vw/golf-mk4-vent/c2gb_golf-mk4-vent_gauge-left.stl",
+     "Gauge on the left"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-c5",
+   "name": "Golf Mk5 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Goes in place of the vent fins and sits in the curved rails at each side. About 11mm slimmer than the clamp-in one. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. No clamp bar",
+   "check": "Only for the 59mm glass screen. The supports behind the screen are built in, but the vent side needs slicer supports. Measure your vent first. This one is drawn for 100 mm across the rails, 55.5 mm tube. It is a push fit and nothing clicks. A strip of foam tape on each rail takes up any slack.",
+   "parts": [
+    [
+     "built-in/cars/vw/golf-mk5-vent/c2gb_golf-mk5-vent.stl",
+     "Golf Mk5 vent"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-ca3",
+   "name": "Audi A3 8L vent",
+   "up": "front",
+   "label": "Version",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Replaces the fins. It clips into the original fin pivot holes. About 11mm slimmer than the clamp-in one. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. No clamp bar",
+   "check": "Only for the 59mm glass screen. The supports behind the screen are built in, but the vent side needs slicer supports. Measure your vent first. This one is drawn for 80.9 mm across the pins, 8.3 mm between fins. The vent is slightly narrower at the top and bottom of one side, so pick the file to match. The 14 pivot pins are only 1.2 mm across, so go gently.",
+   "parts": [
+    [
+     "built-in/cars/audi/a3-8l-vent/c2gb_a3-8l-vent_narrow-left.stl",
+     "Narrow end left"
+    ],
+    [
+     "built-in/cars/audi/a3-8l-vent/c2gb_a3-8l-vent_narrow-right.stl",
+     "Narrow end right"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-ce46",
+   "name": "BMW E46 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Fills the vent face, with fins either side of the gauge. About 11mm slimmer than the clamp-in one. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. No clamp bar",
+   "check": "Only for the 59mm glass screen. The supports behind the screen are built in, but the vent side needs slicer supports. Measure your vent first. This one is drawn for 102.1 × 69.9 mm, face curved 12.5 mm. It is a push fit and nothing clicks. A strip of foam tape round the edge takes up any slack.",
+   "parts": [
+    [
+     "built-in/cars/bmw/e46-vent/c2gb_e46-vent.stl",
+     "BMW E46 vent"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-cf7",
+   "name": "Fiesta Mk7 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Plugs into the round vent once the ball is out. About 11mm slimmer than the clamp-in one. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 2 loops of 3 mm O-ring cord",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Measure your vent first. This one is drawn for 66 mm spigot. Grips on two loops of 3 mm O-ring cord, so it does not need tape. That vent will not blow as well.",
+   "parts": [
+    [
+     "built-in/cars/ford/fiesta-mk7-vent/c2gb_fiesta-mk7-vent.stl",
+     "Fiesta Mk7 vent"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-cgt",
+   "name": "GT86 / BRZ vent",
+   "up": "front",
+   "label": "Version",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Slides into the round vent and clicks in at each side. About 13mm slimmer than the clamp-in one. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. No clamp bar",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Measure your vent first. This one is drawn for 81.4 mm at the front, 80.3 mm at the back, 21 mm deep. The two small nubs at the back sit on sprung tongues, so go in straight.",
+   "parts": [
+    [
+     "built-in/cars/toyota/gt86-brz-vent/c2gb_gt86-brz-vent.stl",
+     "GT86 / BRZ vent"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-ctt",
+   "name": "Audi TT 8N vent",
+   "up": "front",
+   "label": "Version",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Plugs into the round vent with a slim 87 mm flange. About 15mm slimmer than the clamp-in one. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. 2 loops of 3 mm O-ring cord",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Measure your vent first. This one is drawn for 82 mm bore, at least 23 mm deep. Grips on two loops of 3 mm O-ring cord. That vent will not blow as well.",
+   "parts": [
+    [
+     "built-in/cars/audi/tt-8n-vent/c2gb_tt-8n-vent.stl",
+     "Audi TT 8N vent"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-cmx",
+   "name": "MX-5 NA / NB vent",
+   "up": "front",
+   "label": "Version",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Replaces the whole eyeball vent. Two flats at the back take the original clips. About 11mm slimmer than the clamp-in one. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. No clamp bar",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Measure your vent first. This one is drawn for 68.5 mm collar, 64 mm step, 58 mm across the flats. Line the flats up with the clips, left and right.",
+   "parts": [
+    [
+     "built-in/cars/mazda/mx5-na-nb-vent/c2gb_mx5-na-nb-vent.stl",
+     "MX-5 NA / NB vent"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-cr53",
+   "name": "MINI R53 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Replaces the vent ball and uses its pivots, so it still tips a little. About 11mm slimmer than the clamp-in one. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. No clamp bar",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Measure your vent first. This one is drawn for 80 mm ball, 40 mm long, 9 mm pivot tabs, 88 mm across. The gauge head is as wide as the ball, so it only tips until the head meets the trim. Check which way your pivot slots open before you print, the rounded end of each tab goes in first.",
+   "parts": [
+    [
+     "built-in/cars/mini/r53-vent/c2gb_r53-vent.stl",
+     "MINI R53 vent"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-cep3",
+   "name": "Civic EP3 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Replaces the whole vent insert, with fins either side of the gauge. About 11mm slimmer than the clamp-in one. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. No clamp bar",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. Measure your vent first. This one is drawn for 84 × 71.2 × 30 mm. The two pins in the vent housing slide up the channels and click into the holes, top and bottom.",
+   "parts": [
+    [
+     "built-in/cars/honda/civic-ep3-vent/c2gb_civic-ep3-vent.stl",
+     "Civic EP3 vent"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-cfs",
+   "name": "BMW F-series vent",
+   "up": "front",
+   "label": "Version",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Replaces the fins in the centre vent and clips into their pivot holes. About 11mm slimmer than the clamp-in one. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. No clamp bar",
+   "check": "Only for the 59mm glass screen. The supports behind the screen are built in, but the vent side needs slicer supports. Measure your vent first. This one is drawn for 113 mm across the pins, 12 to 12.5 mm between fins. The pins are only 2 mm across, so go gently. The row of pins at one edge sits 3 mm deeper than at the other, so turn the pod to match your vent. The gauge screws work either way round.",
+   "parts": [
+    [
+     "built-in/cars/bmw/f-series-vent/c2gb_f-series-vent.stl",
+     "BMW F-series vent"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-c6",
+   "name": "Golf Mk6 vent",
+   "up": "front",
+   "label": "Version",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Replaces the fins in the side vent. About 11mm slimmer than the clamp-in one. Uses the twist-on bezel off your gauge.",
+   "fixings": "3 × M2 × 3 heat-set inserts and 3 × M2 × 14 screws per gauge, a 0.5mm foam pad and the back cap off your gauge. No clamp bar",
+   "check": "Only for the 59mm glass screen. The supports behind the screen are built in, but the vent side needs slicer supports. Measure your vent first. This one is drawn for 128 mm across the tabs, 124 × 50 mm frame. The vent has one top corner cut away, so pick the file to match yours, looking at the dash.",
+   "parts": [
+    [
+     "built-in/cars/vw/golf-mk6-vent/c2gb_golf-mk6-vent_cut-corner-left.stl",
+     "Cut corner on the left"
+    ],
+    [
+     "built-in/cars/vw/golf-mk6-vent/c2gb_golf-mk6-vent_cut-corner-right.stl",
+     "Cut corner on the right"
+    ]
+   ]
+  },
+  {
+   "group": "Built in, one car",
+   "id": "b-m4din",
+   "name": "Golf Mk4 triple, radio tray",
+   "up": "front",
+   "label": "Part",
+   "text": "You take your gauge apart for this one: the screen and board screw straight into the mount. Three gauges in the Mk4 radio tray, turned 12.5° up and 7° towards the driver (right-hand drive).",
+   "fixings": "9 × M2 × 3 heat-set inserts, 9 × M2 × 14 screws, 0.5mm foam pads and the back caps off your gauges. It clicks into the tray",
+   "check": "Only for the 59mm glass screen. The supports are built in, so print it with slicer supports off. You need the holder and the bezel. It stands 5mm out at the top right and 44mm at the bottom left, so check your gears.",
+   "parts": [
+    [
+     "built-in/cars/vw/golf-mk4-din/c2gb_golf-mk4-din_3-gauge_holder_print.stl",
+     "Holder"
+    ],
+    [
+     "built-in/cars/vw/golf-mk4-din/c2gb_golf-mk4-din_3-gauge_bezel_print.stl",
+     "Bezel"
+    ]
+   ]
   }
  ],
  "cars": [
@@ -285,7 +2673,8 @@
   [
    "VW Golf Mk3 centre vent",
    [
-    "c3"
+    "c3",
+    "b-c3"
    ],
    "",
    true
@@ -293,7 +2682,8 @@
   [
    "VW Golf Mk4 vent",
    [
-    "c4"
+    "c4",
+    "b-c4"
    ],
    "",
    true
@@ -301,7 +2691,8 @@
   [
    "VW Golf Mk5 vent",
    [
-    "c5"
+    "c5",
+    "b-c5"
    ],
    "",
    true
@@ -309,7 +2700,8 @@
   [
    "Audi A3 8L vent",
    [
-    "ca3"
+    "ca3",
+    "b-ca3"
    ],
    "",
    true
@@ -317,7 +2709,8 @@
   [
    "BMW E46 vent",
    [
-    "ce46"
+    "ce46",
+    "b-ce46"
    ],
    "",
    true
@@ -325,7 +2718,8 @@
   [
    "Ford Fiesta Mk7 round vent",
    [
-    "cf7"
+    "cf7",
+    "b-cf7"
    ],
    "",
    true
@@ -333,7 +2727,8 @@
   [
    "Toyota GT86 / Subaru BRZ round vent",
    [
-    "cgt"
+    "cgt",
+    "b-cgt"
    ],
    "",
    true
@@ -341,7 +2736,8 @@
   [
    "Audi TT 8N round vent",
    [
-    "ctt"
+    "ctt",
+    "b-ctt"
    ],
    "",
    true
@@ -349,7 +2745,8 @@
   [
    "Mazda MX-5 NA / NB round vent",
    [
-    "cmx"
+    "cmx",
+    "b-cmx"
    ],
    "",
    true
@@ -357,7 +2754,8 @@
   [
    "MINI R50 / R52 / R53 round vent",
    [
-    "cr53"
+    "cr53",
+    "b-cr53"
    ],
    "",
    true
@@ -365,7 +2763,8 @@
   [
    "Honda Civic EP3 vent",
    [
-    "cep3"
+    "cep3",
+    "b-cep3"
    ],
    "",
    true
@@ -373,7 +2772,8 @@
   [
    "BMW 1 / 2 / 3 / 4 Series F-chassis centre vent",
    [
-    "cfs"
+    "cfs",
+    "b-cfs"
    ],
    "",
    true
@@ -381,7 +2781,16 @@
   [
    "VW Golf Mk6 side vent",
    [
-    "c6"
+    "c6",
+    "b-c6"
+   ],
+   "",
+   true
+  ],
+  [
+   "VW Golf Mk4 radio tray, 3 gauges",
+   [
+    "b-m4din"
    ],
    "",
    true

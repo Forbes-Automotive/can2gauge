@@ -20,6 +20,9 @@ Sizes for these were measured from pods other people have shared, then drawn fro
 - [BMW 1 / 2 / 3 / 4 Series F-chassis centre vent](bmw/f-series-vent/README.md)
 - [VW Golf Mk6 side vent](vw/golf-mk6-vent/README.md)
 - [VW Golf Mk4 ashtray](vw/golf-mk4-ashtray/README.md)
+- [VW Golf Mk4 radio tray, 3 gauges](built-in/README.md#made-for-one-car), built in only (`built-in/cars/vw/golf-mk4-din`)
+
+The vents also come as [built-in versions](built-in/README.md), where the bare screen and board screw into the pod. They sit 11 to 15 mm closer to the vent.
 
 ## Everything else
 
