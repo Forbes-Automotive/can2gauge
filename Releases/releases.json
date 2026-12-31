@@ -8,7 +8,7 @@
       "date": "2026-12-31",
       "ota": true,
       "minFrom": "0.39.8",
-      "notes": "Nine new web pages, nothing hidden. Change Value on the screen lists everything the web page does. ME7, EDC and MED9 loggers. BMW EDC16 on K-line and BMW E-series / 8HP on CAN. usb2ip: update it to 2.3 too.",
+      "notes": "Nine new web pages. Change Value on the screen lists everything the web page does. ME7, EDC and MED9 loggers. BMW EDC16 on K-line, BMW E-series and 8HP on CAN. Update usb2ip to 2.3 too.",
       "firmware": {
         "path": "V1.8.0/firmware.bin",
         "size": 3378224,
@@ -18,42 +18,6 @@
         "path": "V1.8.0/littlefs.bin",
         "size": 9764864,
         "sha256": "e078f2b7349e9235f3a5d935f3ea691d3866bb6f67e46ee742a8d37496d1ce32"
-      }
-    },
-    {
-      "version": "1.7.38",
-      "channel": "beta",
-      "date": "2026-12-30",
-      "ota": true,
-      "minFrom": "0.39.8",
-      "notes": "Beta. K-line and CAN both wired: one source leads each value (CAN first), and either takes over by itself without the value blinking. ME7 logger: 18 ECU maps on the gauge, picked by the ECU's part number and software version, and it reads as fast as the ECU answers. VAG fault codes have names. Keeps off the K-line while another scan tool has the ECU; menu > Scan Tool pauses the gauge so one can connect (there when there is something to pause).",
-      "firmware": {
-        "path": "V1.7.38/firmware.bin",
-        "size": 3338080,
-        "sha256": "4a2fd6c4a2fbf8cf409986558e9ae60e6b7bcc7488d8ff94b7b5e13eb36f31bf"
-      },
-      "filesystem": {
-        "path": "V1.7.38/littlefs.bin",
-        "size": 9764864,
-        "sha256": "9b78c73ed62ba67331b1ff8f8bdf71875229e7b0924a70713092f3e23605dc77"
-      }
-    },
-    {
-      "version": "1.7.37",
-      "channel": "beta",
-      "date": "2026-12-30",
-      "ota": true,
-      "minFrom": "0.39.8",
-      "notes": "Beta. With the K-line and the CAN both wired, one source now leads each value, so a needle no longer jumps between the two: the CAN leads, the K-line fills in what it doesn't send, and either takes over by itself if the other stops (CAN tab > More Options > Engine Values From). Menu > Scan Tool pauses the gauge so another scan tool can connect.",
-      "firmware": {
-        "path": "V1.7.37/firmware.bin",
-        "size": 3335392,
-        "sha256": "db5549031c71e251720f7ec637f75d1b45df1c24dbf9515989f6ffb7045732c5"
-      },
-      "filesystem": {
-        "path": "V1.7.37/littlefs.bin",
-        "size": 9764864,
-        "sha256": "0bd1ad5dc7e2b677dcb6de92f8d225f6e994239ab2315961bda8e4b7df9ef652"
       }
     },
     {
@@ -72,132 +36,6 @@
         "path": "V1.7.35/littlefs.bin",
         "size": 9764864,
         "sha256": "f858cf23ea5fee9d5d1bd70ba5c2dd68c81661095c97cdfedc272d7da75be918"
-      }
-    },
-    {
-      "version": "1.7.33",
-      "channel": "stable",
-      "date": "2026-12-29",
-      "ota": true,
-      "minFrom": "0.39.8",
-      "notes": "Boot scenes hand over cleanly from gauge to gauge, in both directions, including on a gauge with Screen Rotation on. A row of gauges starts together. An update from one gauge to another always needs a tap on its screen. Every gauge in a row needs this version to start together.",
-      "firmware": {
-        "path": "V1.7.33/firmware.bin",
-        "size": 3334368,
-        "sha256": "79834f31bfee0471da66ba10404fbcf5dd2b15a502f9f5c0d1ccb11ca8945775"
-      },
-      "filesystem": {
-        "path": "V1.7.33/littlefs.bin",
-        "size": 9764864,
-        "sha256": "4baeb5977a3f0ccf7163f983a2343856bf68984474a8147bb353457f71ae12d5"
-      }
-    },
-    {
-      "version": "1.7.21",
-      "channel": "stable",
-      "date": "2026-12-28",
-      "ota": true,
-      "minFrom": "0.39.8",
-      "notes": "Pick which gauge's settings go to which (Copy Settings). The car's warning lights are picked one by one in First Boot or Triggers, none on until you do. Build Your Own pages are copied too",
-      "firmware": {
-        "path": "V1.7.21/firmware.bin",
-        "size": 3325904,
-        "sha256": "f8208dfd7a7485ff401a55e7acb9a7c7feeaa9fcf0ddad022413fa1c0ae37e62"
-      },
-      "filesystem": {
-        "path": "V1.7.21/littlefs.bin",
-        "size": 9764864,
-        "sha256": "fe1d1b0f4779a2cf5aa3fca437e2909677fb2cad6043435fb33338ef17a2e4d6"
-      }
-    },
-    {
-      "version": "1.7.20",
-      "channel": "stable",
-      "date": "2026-12-28",
-      "ota": true,
-      "minFrom": "0.39.8",
-      "notes": "Set Numbers finishes properly, warning lights are icons (can be hidden), Cancel and Not Now when copying settings",
-      "firmware": {
-        "path": "V1.7.20/firmware.bin",
-        "size": 3320688,
-        "sha256": "8e683aa3eb075cac1e3bba41d378faf97c6f6de461586a2a865ccd1683144353"
-      },
-      "filesystem": {
-        "path": "V1.7.20/littlefs.bin",
-        "size": 9764864,
-        "sha256": "2a83bbd07f919688e889c95df70441eaa4e8a99092bc856492f80bd0d3be33f6"
-      }
-    },
-    {
-      "version": "1.7.19",
-      "channel": "stable",
-      "date": "2026-12-28",
-      "ota": true,
-      "minFrom": "0.39.8",
-      "notes": "The row waits for its slowest gauge, so every gauge starts together. Copy Settings tries again by itself. The question to update from another gauge stays up until it is tapped. Build Your Own pages, scenes and mascots from the Windows Designer. Needs the firmware AND the filesystem.",
-      "firmware": {
-        "path": "V1.7.19/firmware.bin",
-        "size": 3313920,
-        "sha256": "032d0307de7f0249022ba2c843330ee50aa2bf1448aba9637d847357f8716b34"
-      },
-      "filesystem": {
-        "path": "V1.7.19/littlefs.bin",
-        "size": 9764864,
-        "sha256": "5779c781f7a699280a50436388d86d016dda1895279379bce60540d599a636ae"
-      }
-    },
-    {
-      "version": "1.7.18",
-      "channel": "stable",
-      "date": "2026-12-28",
-      "ota": true,
-      "minFrom": "0.39.8",
-      "notes": "The question to update from another gauge stays on the screen until it is tapped. Gauges in a row start together again after being powered or flashed one at a time. Build Your Own pages, scenes and mascots from the Windows Designer. Needs the firmware AND the filesystem.",
-      "firmware": {
-        "path": "V1.7.18/firmware.bin",
-        "size": 3312560,
-        "sha256": "c1999172a394c4ace58b7fc58d0f11de693e449fbbe7371521c43a5d08358cf7"
-      },
-      "filesystem": {
-        "path": "V1.7.18/littlefs.bin",
-        "size": 9764864,
-        "sha256": "862a38c171b3136acdd8d0de7b1abec7f80dfd8f3b854f92f14b1b81b89b90c9"
-      }
-    },
-    {
-      "version": "1.7.17",
-      "channel": "stable",
-      "date": "2026-12-28",
-      "ota": true,
-      "minFrom": "0.39.8",
-      "notes": "Gauges in a row start together again after being powered or flashed one at a time. With 1.7.16's Build Your Own pages, scenes and mascots from the Windows Designer. Needs the firmware AND the filesystem.",
-      "firmware": {
-        "path": "V1.7.17/firmware.bin",
-        "size": 3312560,
-        "sha256": "ba77fc900136a8f2c08030d24fe8c9a6e3b5daff77012d1b99e3da566204d643"
-      },
-      "filesystem": {
-        "path": "V1.7.17/littlefs.bin",
-        "size": 9764864,
-        "sha256": "7396746103e7fadaff2b2cacad7afce647971821ce12f84c0858d46b477bebdc"
-      }
-    },
-    {
-      "version": "1.7.16",
-      "channel": "stable",
-      "date": "2026-12-28",
-      "ota": true,
-      "minFrom": "0.39.8",
-      "notes": "Build Your Own pages from the Windows Designer: up to eight pages with backgrounds, plus a scene or mascot, on one gauge. Backgrounds, menu pictures and scenes use far less memory, also with the screen upside down or trimmed. Page changes are no longer missed while the screen is busy. Needs the firmware AND the filesystem.",
-      "firmware": {
-        "path": "V1.7.16/firmware.bin",
-        "size": 3312512,
-        "sha256": "baeda5cd3f309fc3b493f896c7104dfefe16867609969cf68d51ac0fc239bc70"
-      },
-      "filesystem": {
-        "path": "V1.7.16/littlefs.bin",
-        "size": 9764864,
-        "sha256": "a20500123a71f347847f48c2ab4daff5c0aae597e47ea0d3da0f4bee20b20f0e"
       }
     },
     {
