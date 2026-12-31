@@ -232,7 +232,7 @@ Gauges also link over WiFi with no chain wire at all: one gauge reads the car an
 ### First Boot
 
 1. **Ignition on.** A new gauge asks *Set this gauge up from your phone?* Tap **Yes**.
-2. **Join its WiFi**, **can2gauge-XXXX** (the last four characters are the gauge's own; open, no password), and open **192.168.1.1** or **c2g.local**. The First Boot page opens by itself.
+2. **Join its WiFi**, **can2gauge-XXXX** (the last four characters are the gauge's own, shown on its screen under menu > **Devices**; open, no password), and open **192.168.1.1** or **c2g.local**. The First Boot page opens by itself.
 3. **Let it look.** It checks every way in (CAN, OBD, K-line, a Bluetooth or WiFi adapter, OpenHaldex, adc2can, usb2ip, other gauges). A Bluetooth adapter it finds is paired there and then, and it runs **Scan My Car** to find what the car can show.
 4. **Pick your gauges**, then press **Finish** (or **Apply**). Nothing changes until you press it.
 

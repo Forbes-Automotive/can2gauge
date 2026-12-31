@@ -11,13 +11,13 @@
       "notes": "Nine new web pages, nothing hidden. Change Value on the screen lists everything the web page does. ME7, EDC and MED9 engine loggers. K-line and CAN together. Using usb2ip? Update it to 2.3 too.",
       "firmware": {
         "path": "V1.8.0/firmware.bin",
-        "size": 3374704,
-        "sha256": "0e56be7fb0fd3696788eb04cb3bcb9cd414a5a02a0372b92c43d031405e402fc"
+        "size": 3375840,
+        "sha256": "f746f461e9c2a1b6f1ebf774f31be9a42ad38daf74f5ef0bd72c8e70acca6d75"
       },
       "filesystem": {
         "path": "V1.8.0/littlefs.bin",
         "size": 9764864,
-        "sha256": "4d7554c8e1b567e9760d497579a35c4b7264092e4510111fa939596489aa5037"
+        "sha256": "d477335d6c3cc919b57bc021d243d631cbd15f6a3aaf20e0a20e1982a647fa65"
       }
     },
     {

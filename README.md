@@ -124,7 +124,7 @@ finds the others by itself. One gauge reads the car and the rest follow.
 ### First Boot
 
 1. **Ignition on.** A new gauge asks *Set this gauge up from your phone?* Tap **Yes**.
-2. **Join its WiFi**, `can2gauge-XXXX` (no password until you set one), and open **`http://192.168.1.1`** or
+2. **Join its WiFi**, `can2gauge-XXXX` (no password until you set one; with more than one gauge, menu > **Devices** shows which name is which), and open **`http://192.168.1.1`** or
    **`http://c2g.local`**. The First Boot page opens by itself.
 3. **Let it look.** It checks every way in (CAN, OBD, K-line, a Bluetooth or WiFi adapter, OpenHaldex, adc2can,
    usb2ip, other gauges). A Bluetooth adapter it finds is paired there and then. When there's a way in it runs
@@ -312,6 +312,7 @@ web UI page too).
 | **Daisy Chain** | Every gauge in the row, **Show Numbers**, **Set Numbers** and **Update Now**, or **Copy Settings** once every gauge is on the same firmware (**Turn On** while the chain is off) |
 | **Output** | The output, what's switching it, and the dash-light state |
 | **Drag Timer** | [0-100 km/h](#drag-timer) |
+| **Devices** | This gauge's **WiFi name**, then your OBD adapter, add-ons and the other gauges: find, pair and check them. Tap a gauge for its WiFi name, its firmware and **Update All Gauges**, or the Daisy Chain screen. Always on the menu |
 | **Scan Tool** | **Pause Reading** while another scan tool is plugged in, **Resume Reading** after. On the menu when a gauge is reading the car |
 | **Update** | New firmware over your phone's hotspot or Home WiFi: **Use Phone Hotspot**, **Check Now**, **Install** ([how](#over-your-phones-hotspot)). Always on the menu |
 | **Settings** | Brightness, Units, Boot Logo, Theme, Number Font, Screensaver, **Screen** (straighten), Reboot |
