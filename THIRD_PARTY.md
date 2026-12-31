@@ -7,6 +7,7 @@
 | OBDb car data (in `data/vdid/`) | OBDb (github.com/OBDb), changed by us | CC BY-SA 4.0 |
 | `data/dtc/sae.json` | OBDex (github.com/foerbsnavi/OBDex) | CC0 1.0 |
 | CAN database files from opendbc | comma.ai | MIT |
+| BMW E-series CAN layout, checked against (no files copied) | HeinrichG-V12/E65_ReverseEngineering, dzid26/opendbc-BMW-E8x-E9x | see each project |
 | `src/display/simd/` | Espressif esp-bsp / esp_lvgl_port | Apache-2.0 |
 | `data/uPlot.*` | uPlot, Leon Sorokin | MIT |
 | Td5 key sum (`src/kline/KLProfile.cpp`) | pajacobson/td5keygen, Copyright (c) 2017 paul@discotd5.com | BSD-2-Clause |

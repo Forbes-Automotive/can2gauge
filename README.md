@@ -842,6 +842,8 @@ Written but not yet proven on a car or the bench:
 - **Choosing each gauge's pages from one gauge** (1.7.2): First Boot's Choose What Each Gauge Shows and the Gauges
   page's Gauges Shown On, with two or more real gauges.
 - **Change Value** (every source from 1.8.0): run on the bench over CAN and K-line, not yet in a car. **Gauge 1, 2, 3** names in a real chain.
+- **BMW E-series CAN profile, finding a BMW engine on K-line, and the K-line retries** (1.8.0): tested against simulated ECUs only,
+  not on a gauge or a car.
 - **The nine web pages** (1.8.0): run on the bench gauge, not yet in a car.
 - **Devices on the round screen** (1.7.2): the list, pairing an OBD adapter, and accepting a chain update with a tap.
 - **Find the Speed** (1.7.2): on a real CAN bus at each of the four speeds.
