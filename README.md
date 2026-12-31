@@ -366,7 +366,7 @@ untouched. Double-tap it for **Rev Runner**, a jump-the-cones game (the brake pe
 **alert** (a red pulsing card over any page), switches the **output**, or both. **No Reading** decides what a failed
 sensor does. The car's **warning lights** (engine light, EPC, traction control, ESC) are simple **is On / is Off**
 choices. Tick the ones you want in First Boot, or later in Triggers, and they show as **icons**: big when one comes on,
-then small at the top of every page. None is on until you pick it. First Boot also suggests triggers for the values your
+then small on every page. They stay out of the way in the menus; your own triggers still show there. None is on until you pick it. First Boot also suggests triggers for the values your
 car has.
 
 <p align="center">
