@@ -23,6 +23,9 @@
 | NimBLE-Arduino (downloaded at build) | h2zero | Apache-2.0 |
 | Baud byte and login key in `lib/ME7Read` | vagflasher (github.com/engcolombo/vagflasher), Copyright (c) 2026 dspl1236 | MIT, text below |
 
+EDC diesel logging (`lib/EDCLogger`, `src/diag/Edc.cpp`) uses facts from Bosch's EDC15 function descriptions, moffa13's
+VAGEDC15Logger and VAGEDC15LoggerPatcher (GPL-3), MTajik's McMess notes and motorlogik. No code was taken from them.
+
 Thanks to NefMoto (github.com/NefMoto): how ME7 ECUs talk while they're read was first learned from their flasher.
 
 ## vagflasher's licence

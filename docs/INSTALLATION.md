@@ -37,6 +37,7 @@ It covers the **V3.4 board** (marked "can2gauge V1.0" on the silkscreen) with fi
   - [Alerts and the Output](#alerts-and-the-output)
 - [Final Checks](#final-checks)
 - [Firmware Updates](#firmware-updates)
+  - [Updating Over Your Phone's Hotspot](#updating-over-your-phones-hotspot)
 - [Troubleshooting](#troubleshooting)
 - [Specifications](#specifications)
 - [Support](#support)
@@ -121,7 +122,7 @@ The back of the gauge has three latching **JST PA (2.0 mm pitch)** plugs: two 4-
 
 ### CAN Termination
 
-The 120 Ω terminator is a setting (**CAN** tab), not a jumper:
+The 120 Ω terminator is a setting (**My Car > CAN**), not a jumper:
 
 | Setting | Use it when |
 |---|---|
@@ -174,7 +175,7 @@ Only power and ground are needed. Add the rest for what you want.
 2. **+12 V** (bus plug pin 1) to a fused 12 V feed: ignition-switched is simplest.
 3. **CAN** (bus plug pins 3 and 4), if you use it: to the OBD port's pins 6 (CAN-H) and 14 (CAN-L), or to the drivetrain CAN at the gateway for the most data. Keep the pair twisted.
 4. **K-line** (output plug pin 2), if you use it: to OBD pin 7.
-5. **Dash lights** (output plug pin 3), if you want night dimming from the lights: to the dash-light feed (VAG 58d, or 58). No wire? The gauge can dim from the car's headlights instead, found by Scan My Car on VW group cars.
+5. **Dash lights** (output plug pin 3), if you want night dimming from the lights: to the dash-light feed (VAG 58d, or 58). No wire? On a VW PQ, MQB or Audi MLB car with the gauge on the CAN wire, pick **Dim the screen > From the car's CAN dimmer**: it dims with the lights and follows the dimmer wheel. Otherwise the gauge can dim from the car's headlights, found by Scan My Car on VW group cars.
 6. **Output** (output plug pin 1), if you want it: to the lamp, buzzer or relay, up to 1.5 A. Use a relay for anything bigger: in high-side mode the load's current goes through the gauge's own input fuse.
 
 ### OBD Port Reference
@@ -268,18 +269,38 @@ Join the gauge's WiFi and open **192.168.1.1** or **c2g.local** (some Android ph
 - [ ] Every plug fully home and latched
 - [ ] Gauge held firmly by the U-bracket, leads tied so nothing pulls on the plugs
 - [ ] First Boot done, and the pages show live values with the engine running
-- [ ] Night dimming works with the lights on (dash-light wire or headlights)
+- [ ] Night dimming works with the lights on (dash-light wire, the car's CAN dimmer or headlights)
 - [ ] Output (if used) switches its load when its trigger fires
 - [ ] On a permanent feed: the gauge goes to standby at ignition off
 - [ ] Settings backed up: **Settings > Device > Download Backup**
 
 ## Firmware Updates
 
-- **Over the air** (OTA tab): **Update from GitHub** (directly, or through the **Home WiFi** bridge), or **Update from Files** (`littlefs.bin`, then `firmware.bin`). A new firmware must confirm itself within 60 s or the gauge rolls back.
+- **Over the internet** (firmware 1.7.0 and later): the gauge goes online through your phone's hotspot (or Home WiFi), checks GitHub and downloads a new version itself, then installs it when you tap **Install**. See [Updating Over Your Phone's Hotspot](#updating-over-your-phones-hotspot) below.
+- **Over the air** (Update page): **Update from GitHub** (directly, or through the **Home WiFi** bridge), or **Update from Files** (`littlefs.bin`, then `firmware.bin`). A new firmware must confirm itself within 60 s or the gauge rolls back.
 - **By USB**, from the [Forbes Automotive Firmware Updater](https://forbes-automotive.com/pages/module-software-updater) in Chrome or Edge.
-- **Gauge to gauge**: update one, then **Update All Gauges** (web UI, Daisy Chain tab) or **Update Now** (menu > Daisy Chain). The newest firmware goes to the others over WiFi, about a minute each. Park first.
+- **Gauge to gauge**: update one, then **Update All Gauges** (web UI, Update page) or **Update Now** (menu > Daisy Chain). The newest firmware goes to the others over WiFi, about a minute each. Park first.
 
 Press **Download Backup** (Settings > Device) before any update.
+
+### Updating Over Your Phone's Hotspot
+
+You only type the hotspot's name and password once. After that, the update is done from the gauge's screen.
+
+1. **Save your hotspot on the gauge (once).** Connect to the gauge's WiFi (**can2gauge-XXXX**), open the web UI (192.168.1.1), go to **Settings > WiFi > Phone hotspot** and type your hotspot's name and password (8 to 64 characters). Tip: with the hotspot on, **Find Networks** then **Use** copies the name exactly (iPhone names often contain a curly apostrophe that's hard to type). The gauge's screen has no keyboard, so this is the only place to type them.
+2. **Turn on your phone's hotspot.**
+   - **iPhone:** Settings > **Personal Hotspot**: turn on **Allow Others to Join** and **Maximize Compatibility** (the gauge only uses 2.4 GHz). **Stay on that screen** until the download has finished: an iPhone switches the hotspot off when nothing has used it for about 90 seconds.
+   - **Android:** Settings > Hotspot & tethering > **Wi-Fi hotspot**: set the band to **2.4 GHz** (or turn on Extend Compatibility), security WPA2 or WPA2/WPA3. Turn **Data Saver** off, or the hotspot won't share any data.
+3. **On the gauge's screen:** open the menu (pull up, or hold) and swipe to **Update** (just before **Settings**), then tap **Use Phone Hotspot**. The gauge joins the hotspot, checks for a newer version and downloads it (the bar shows how far it has got). The gauge keeps working normally meanwhile.
+4. When it says **"1.8.x available - Install?"**, tap **Install**, then tap it again to confirm (or press **Install** on the web UI's Update page > **Update over Internet**). Keep the gauge powered: it shows a progress ring, restarts on the new version and confirms itself within 60 s, or goes back to the old version.
+5. Turn the phone's hotspot off afterwards. The gauge leaves the hotspot by itself a couple of minutes after it's done.
+
+Good to know:
+
+- **Home WiFi works too.** If the gauge is joined to your Home WiFi (Settings > Home WiFi), it checks by itself, at most every 12 hours, and downloads new versions in the background. It **never installs without your tap**. Turn **Check and download by itself** off on the OTA tab's **Update over Internet** card to stop that.
+- **The gauge's own WiFi stays up** during an update, but it may change channel while it's on the hotspot, so a phone or laptop on the gauge's WiFi can drop for a moment and rejoin.
+- **A WiFi OBD adapter** uses the same WiFi connection, so **Use Phone Hotspot** is refused while one is in use (the Update screen says so). Bluetooth adapters are not affected.
+- If the Update screen says **"needs a USB update"**, use the [Forbes Automotive Firmware Updater](https://forbes-automotive.com/pages/module-software-updater) by USB instead.
 
 ## Troubleshooting
 
@@ -287,13 +308,18 @@ Press **Download Backup** (Settings > Device) before any update.
 |---|---|---|
 | Screen stays dark | No 12 V, or USB power only (the backlight runs from 12 V) | Check 12 V and ground at the bus plug |
 | No WiFi network | The WiFi has gone to sleep with nobody connected | Open the menu on the screen (pull up, or hold) to wake it |
-| No values over CAN | CAN-H / CAN-L swapped, wrong speed, or the gateway is asleep | Check the pair against the OBD pins and the CAN tab's settings |
+| No values over CAN | CAN-H / CAN-L swapped, wrong speed, or the gateway is asleep | Check the pair against the OBD pins and My Car > CAN |
 | Bluetooth adapter not found | Not a Bluetooth LE adapter | The gauge needs a BLE ("iPhone compatible") adapter: SPP-only "Android" adapters won't work |
 | K-line doesn't answer | Wire on the wrong OBD pin, or ignition off | K-line is OBD pin 7, on J_OUT pin 2; ignition on |
 | Doesn't dim at night | No dash-light wire, or the input sense is wrong | Settings > Power & Wiring > Illumination: check the input state and **Input** (High or Low = on) |
 | Gauge doesn't wake on a permanent feed | No ignition source set | Settings > Power & Wiring > Ignition |
 | Other gauges don't follow | Different firmware, or no chain link | Daisy Chain > **Update All Gauges**; check the chain wiring or WiFi |
 | Picture crooked or upside down | Mounting | Settings > Display: **Rotation Trim**, **Upside Down** |
+| Update: "Can't find ... - is the hotspot on?" | Hotspot off, on 5 GHz only, or (iPhone) the Personal Hotspot screen was left | iPhone: Maximize Compatibility on, stay on the screen; Android: band 2.4 GHz |
+| Update: "... refused the password" | The saved password doesn't match the phone's | Retype it in the web UI, Settings > WiFi > **Phone hotspot** |
+| Update: "This hotspot clashes with the gauge's address" | The phone hands out 192.168.1.x addresses, the same as the gauge's own WiFi | Use another phone's hotspot, or Home WiFi |
+| Update: joins but never finishes the check | The phone shares no data (Android Data Saver on, or no mobile signal) | Turn Data Saver off; try again where there's signal |
+| Menu shows no pictures after an update | Only `firmware.bin` was updated over older web-page files | Update `littlefs.bin` too (the normal update routes do both) |
 
 ## Specifications
 
@@ -314,7 +340,7 @@ Press **Download Backup** (Settings > Device) before any update.
 ## Support
 
 <!-- shared:support -->
-- **Firmware updates:** over WiFi from the module's **OTA** tab, or by USB from the [Forbes Automotive Firmware Updater](https://forbes-automotive.com/pages/module-software-updater) (Chrome or Edge on a computer).
+- **Firmware updates:** over WiFi from the web UI's **Update** page, or by USB from the [Forbes Automotive Firmware Updater](https://forbes-automotive.com/pages/module-software-updater) (Chrome or Edge on a computer).
 - **Source code, releases and issues:** [Forbes-Automotive/can2gauge on GitHub](https://github.com/Forbes-Automotive/can2gauge)
 - **Shop and contact:** [forbes-automotive.com](https://forbes-automotive.com)
 

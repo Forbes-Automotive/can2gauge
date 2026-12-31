@@ -1,7 +1,25 @@
 {
   "product": "can2gauge",
-  "latest": "1.7.0",
+  "latest": "1.8.0",
   "releases": [
+    {
+      "version": "1.8.0",
+      "channel": "stable",
+      "date": "2026-12-31",
+      "ota": true,
+      "minFrom": "0.39.8",
+      "notes": "Nine new web pages, nothing hidden. Change Value on the screen lists everything the web page does. ME7, EDC and MED9 engine loggers. K-line and CAN together. Using usb2ip? Update it to 2.3 too.",
+      "firmware": {
+        "path": "V1.8.0/firmware.bin",
+        "size": 3374704,
+        "sha256": "0e56be7fb0fd3696788eb04cb3bcb9cd414a5a02a0372b92c43d031405e402fc"
+      },
+      "filesystem": {
+        "path": "V1.8.0/littlefs.bin",
+        "size": 9764864,
+        "sha256": "4d7554c8e1b567e9760d497579a35c4b7264092e4510111fa939596489aa5037"
+      }
+    },
     {
       "version": "1.7.35",
       "channel": "beta",
