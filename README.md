@@ -12,7 +12,7 @@ or 0-5 V sensors through an **adc2can**. With the **can2gauge Link** Android app
 </p>
 
 > [!NOTE]
-> **Firmware 1.8.0.** New since 1.7.0: [web pages laid out afresh](#the-web-ui), [Build Your Own pages](#build-your-own) with the Windows
+> **Firmware 1.8.1:** a mode forced by ESP off or the hazards on an OpenHaldex shows here too, and a refused mode change says why. New since 1.7.0: [web pages laid out afresh](#the-web-ui), [Build Your Own pages](#build-your-own) with the Windows
 > [can2gauge Designer](#can2gauge-designer), boot scenes and mascots, a theme for each page,
 > [each gauge's pages chosen from one gauge](#choosing-what-each-gauge-shows), [tap to change](#tap-to-change), the
 > [My Car page](#the-my-car-page), [MED9.1 fast logging](#engine-ecu), warning lights in

@@ -1,7 +1,25 @@
 {
   "product": "can2gauge",
-  "latest": "1.8.0",
+  "latest": "1.8.1",
   "releases": [
+    {
+      "version": "1.8.1",
+      "channel": "stable",
+      "date": "2027-01-02",
+      "ota": true,
+      "minFrom": "0.39.8",
+      "notes": "OpenHaldex: a mode forced by ESP off, the hazards, the external button or the car's drive mode now shows on the gauge, with the reason. A refused mode change says why. Needs OpenHaldex 12.00.12.",
+      "firmware": {
+        "path": "V1.8.1/firmware.bin",
+        "size": 3384368,
+        "sha256": "7ba6169a5f9debb3da161b382af2edf8e8c065694887db10e80edc4561be9097"
+      },
+      "filesystem": {
+        "path": "V1.8.1/littlefs.bin",
+        "size": 9764864,
+        "sha256": "d86e366c1b25a2bfe7d08c2accc565189eced834c24236b44454ef7113138727"
+      }
+    },
     {
       "version": "1.8.0",
       "channel": "stable",
